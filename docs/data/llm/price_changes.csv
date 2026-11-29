@@ -2539,3 +2539,12 @@ date,source,model,provider,input_usd_per_mtok,output_usd_per_mtok,event
 2026-11-28,openrouter,inclusionai/ling-3.2-flash:free,inclusionai,,,removed
 2026-11-28,openrouter,qwen/qwen3-235b-a22b-thinking-2507,qwen,,,removed
 2026-11-28,openrouter,z-ai/glm-5.2:batch,z-ai,,,removed
+2026-11-29,openrouter,moonshotai/kimi-k3.1-pro,moonshotai,0.253,8.8,change
+2026-11-29,openrouter,z-ai/glm-5.2,z-ai,0.007,6.8,change
+2026-11-29,openrouter,z-ai/glm-5.2:batch,z-ai,0.322,0.989,new
+2026-11-29,openrouter,nvidia/nemotron-3-ultra-550b-a55b,nvidia,0.5,2.15,change
+2026-11-29,openrouter,deepseek/deepseek-v4-pro,deepseek,0.89,1.5069,change
+2026-11-29,openrouter,qwen/qwen3.5-9b,qwen,0.085,0.125,change
+2026-11-29,openrouter,openai/gpt-oss-20b,openai,0.075,0.3,change
+2026-11-29,openrouter,deepseek/deepseek-r1-0528,deepseek,0.5,2.18,change
+2026-11-29,openrouter,moonshotai/kimi-k2,moonshotai,,,removed
