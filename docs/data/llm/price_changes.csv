@@ -2548,3 +2548,15 @@ date,source,model,provider,input_usd_per_mtok,output_usd_per_mtok,event
 2026-11-29,openrouter,openai/gpt-oss-20b,openai,0.075,0.3,change
 2026-11-29,openrouter,deepseek/deepseek-r1-0528,deepseek,0.5,2.18,change
 2026-11-29,openrouter,moonshotai/kimi-k2,moonshotai,,,removed
+2026-11-30,openrouter,deepseek/deepseek-v4.1-flash-1017,deepseek,0.3,1.2,change
+2026-11-30,openrouter,z-ai/glm-5.3-flash,z-ai,0.0356,0.0815,change
+2026-11-30,openrouter,~z-ai/glm-latest,~z-ai,0.0698,1.32,change
+2026-11-30,openrouter,nvidia/nemotron-3.5-lightning,nvidia,0.07,0.2,change
+2026-11-30,openrouter,~deepseek/deepseek-v4-flash-latest,~deepseek,0.0456,0.27,change
+2026-11-30,openrouter,deepseek/deepseek-v4-pro,deepseek,0.8882,1.5069,change
+2026-11-30,openrouter,google/gemma-4-26b-a4b-it,google,0.09,0.3,change
+2026-11-30,openrouter,qwen/qwen3.5-9b,qwen,0.077,0.114,change
+2026-11-30,openrouter,z-ai/glm-4.7,z-ai,0.4,1.75,change
+2026-11-30,openrouter,inclusionai/ling-3.0-tiny,inclusionai,,,removed
+2026-11-30,openrouter,nvidia/nemotron-3.5-content-safety,nvidia,,,removed
+2026-11-30,openrouter,z-ai/glm-5.2:batch,z-ai,,,removed
