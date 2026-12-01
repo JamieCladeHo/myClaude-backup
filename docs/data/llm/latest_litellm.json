@@ -385,8 +385,8 @@
  },
  "daybreak-blue-latest": {
   "context": 922000,
-  "input": 4.0,
-  "output": 20.0,
+  "input": 5.0,
+  "output": 30.0,
   "provider": "openai"
  },
  "daybreak-red-latest": {
@@ -631,14 +631,14 @@
  },
  "gemini/gemini-4-argon": {
   "context": 1048576,
-  "input": 2.0,
-  "output": 10.0,
+  "input": 4.0,
+  "output": 20.0,
   "provider": "gemini"
  },
  "gemini/gemini-4-carbon": {
   "context": 1048576,
-  "input": 2.0,
-  "output": 10.0,
+  "input": 4.0,
+  "output": 20.0,
   "provider": "gemini"
  },
  "gemini/gemini-4-hydrogen": {
@@ -1213,8 +1213,8 @@
  },
  "gpt-5.6": {
   "context": 922000,
-  "input": 4.0,
-  "output": 20.0,
+  "input": 5.0,
+  "output": 30.0,
   "provider": "openai"
  },
  "gpt-5.6-cyber": {
@@ -1231,8 +1231,8 @@
  },
  "gpt-5.6-sol": {
   "context": 922000,
-  "input": 4.0,
-  "output": 20.0,
+  "input": 5.0,
+  "output": 30.0,
   "provider": "openai"
  },
  "gpt-5.6-terra": {
@@ -1369,8 +1369,8 @@
  },
  "gpt-daybreak-blue-latest": {
   "context": 922000,
-  "input": 4.0,
-  "output": 20.0,
+  "input": 5.0,
+  "output": 30.0,
   "provider": "openai"
  },
  "gpt-daybreak-red-latest": {
@@ -2097,6 +2097,12 @@
   "context": "",
   "input": 1.5,
   "output": 7.5,
+  "provider": "perplexity"
+ },
+ "perplexity/google/gemini-4-neon": {
+  "context": "",
+  "input": 3.0,
+  "output": 15.0,
   "provider": "perplexity"
  },
  "perplexity/llama-2-70b-chat": {
