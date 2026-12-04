@@ -2095,14 +2095,14 @@
  },
  "perplexity/google/gemini-4-argon": {
   "context": "",
-  "input": 2.0,
-  "output": 10.0,
+  "input": 4.0,
+  "output": 20.0,
   "provider": "perplexity"
  },
  "perplexity/google/gemini-4-carbon": {
   "context": "",
-  "input": 2.0,
-  "output": 10.0,
+  "input": 4.0,
+  "output": 20.0,
   "provider": "perplexity"
  },
  "perplexity/google/gemini-4-hydrogen": {

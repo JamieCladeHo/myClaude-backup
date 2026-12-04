@@ -450,8 +450,8 @@
  "deepseek/deepseek-v4-flash-0731": {
   "context": 1048576,
   "created": "2026-07-31",
-  "input": 0.13,
-  "output": 0.23,
+  "input": 0.0458,
+  "output": 0.27,
   "provider": "deepseek"
  },
  "deepseek/deepseek-v4-flash-0731:batch": {
@@ -471,21 +471,21 @@
  "deepseek/deepseek-v4-pro": {
   "context": 1048576,
   "created": "2026-04-24",
-  "input": 0.6018,
-  "output": 1.5239,
+  "input": 0.89,
+  "output": 1.5069,
   "provider": "deepseek"
  },
  "deepseek/deepseek-v4-pro-0813": {
   "context": 1048576,
   "created": "2026-08-12",
-  "input": 0.275,
-  "output": 4.3,
+  "input": 0.2942,
+  "output": 4.4,
   "provider": "deepseek"
  },
  "deepseek/deepseek-v4.1-flash": {
   "context": 1048576,
   "created": "2026-09-10",
-  "input": 0.051,
+  "input": 0.0505,
   "output": 0.48,
   "provider": "deepseek"
  },
@@ -1017,8 +1017,8 @@
  "meta/muse-glimmer-30b": {
   "context": 131072,
   "created": "2026-08-09",
-  "input": 0.25,
-  "output": 1.1,
+  "input": 0.3,
+  "output": 1.2,
   "provider": "meta"
  },
  "meta/muse-glimmer-30b:batch": {
@@ -1108,8 +1108,8 @@
  "minimax/minimax-m3.1-flash": {
   "context": 1048576,
   "created": "2026-10-19",
-  "input": 0.075,
-  "output": 0.3,
+  "input": 0.15,
+  "output": 0.6,
   "provider": "minimax"
  },
  "minimax/minimax-m3:batch": {
@@ -1117,6 +1117,13 @@
   "created": "2026-05-31",
   "input": 0.224,
   "output": 0.88,
+  "provider": "minimax"
+ },
+ "minimax/minimax-m4": {
+  "context": 1000000,
+  "created": "2026-12-03",
+  "input": 0.8,
+  "output": 3.1,
   "provider": "minimax"
  },
  "mistralai/codestral-2508": {
@@ -1290,8 +1297,8 @@
  "moonshotai/kimi-k2.5": {
   "context": 262144,
   "created": "2026-01-27",
-  "input": 0.6,
-  "output": 3.0,
+  "input": 0.5,
+  "output": 2.5,
   "provider": "moonshotai"
  },
  "moonshotai/kimi-k2.6": {
@@ -1414,9 +1421,9 @@
   "provider": "nvidia"
  },
  "nvidia/nemotron-3.5-lightning": {
-  "context": 1048576,
+  "context": 262144,
   "created": "2026-08-11",
-  "input": 0.05,
+  "input": 0.06,
   "output": 0.16,
   "provider": "nvidia"
  },
@@ -2162,6 +2169,13 @@
   "output": 0.5,
   "provider": "particle-ai"
  },
+ "particle-ai/particle-1:free": {
+  "context": 1048576,
+  "created": "2026-10-28",
+  "input": 0.0,
+  "output": 0.0,
+  "provider": "particle-ai"
+ },
  "perceptron/perceptron-mk1": {
   "context": 32768,
   "created": "2026-05-12",
@@ -2375,8 +2389,8 @@
  "qwen/qwen3.5-9b": {
   "context": 262144,
   "created": "2026-03-10",
-  "input": 0.083,
-  "output": 0.122,
+  "input": 0.085,
+  "output": 0.125,
   "provider": "qwen"
  },
  "qwen/qwen3.5-flash-02-23": {
@@ -2410,8 +2424,8 @@
  "qwen/qwen3.6-35b-a3b": {
   "context": 262144,
   "created": "2026-04-27",
-  "input": 0.111,
-  "output": 0.833,
+  "input": 0.116,
+  "output": 0.867,
   "provider": "qwen"
  },
  "qwen/qwen3.6-flash": {
@@ -2526,9 +2540,9 @@
   "output": 1.875,
   "provider": "radixark"
  },
- "recursive/flint-v1.0:free": {
+ "recursive/flint-v1.1:free": {
   "context": 262144,
-  "created": "2026-10-21",
+  "created": "2026-12-02",
   "input": 0.0,
   "output": 0.0,
   "provider": "recursive"
@@ -2536,7 +2550,7 @@
  "reflection/beam-1.0-501b-a23b": {
   "context": 1048576,
   "created": "2026-10-16",
-  "input": 0.25,
+  "input": 0.3,
   "output": 1.0,
   "provider": "reflection"
  },
@@ -2599,8 +2613,8 @@
  "sakana/sakana-namazu": {
   "context": 262144,
   "created": "2026-08-11",
-  "input": 0.95,
-  "output": 4.0,
+  "input": 1.9,
+  "output": 6.0,
   "provider": "sakana"
  },
  "sao10k/l3-lunaris-8b": {
@@ -2639,15 +2653,8 @@
   "provider": "stepfun"
  },
  "stepfun/step-5": {
-  "context": 1000000,
+  "context": 1048576,
   "created": "2026-11-30",
-  "input": 1.0,
-  "output": 2.7,
-  "provider": "stepfun"
- },
- "stepfun/step-5-preview": {
-  "context": 262144,
-  "created": "2026-10-08",
   "input": 1.0,
   "output": 2.7,
   "provider": "stepfun"
@@ -2676,8 +2683,8 @@
  "tencent/hy3": {
   "context": 262144,
   "created": "2026-07-06",
-  "input": 0.0825,
-  "output": 0.33,
+  "input": 0.132,
+  "output": 0.528,
   "provider": "tencent"
  },
  "tencent/hy4": {
@@ -2697,8 +2704,8 @@
  "tencent/hy4-preview": {
   "context": 1048576,
   "created": "2026-08-28",
-  "input": 0.7506,
-  "output": 2.2509,
+  "input": 0.834,
+  "output": 2.501,
   "provider": "tencent"
  },
  "thedrummer/cydonia-24b-v4.1": {
@@ -2757,13 +2764,6 @@
   "output": 0.96,
   "provider": "thinkingmachines"
  },
- "tngtech/deepseek-r1t2-chimera": {
-  "context": 131072,
-  "created": "2025-07-08",
-  "input": 1.0,
-  "output": 2.625,
-  "provider": "tngtech"
- },
  "undi95/remm-slerp-l2-13b": {
   "context": 6144,
   "created": "2023-07-22",
@@ -2776,13 +2776,6 @@
   "created": "2026-11-24",
   "input": 0.01,
   "output": 0.04,
-  "provider": "upstage"
- },
- "upstage/solar-mini4": {
-  "context": 524288,
-  "created": "2026-09-23",
-  "input": 0.05,
-  "output": 0.2,
   "provider": "upstage"
  },
  "upstage/solar-pro-4-contributor": {
@@ -3079,18 +3072,25 @@
   "output": 0.2,
   "provider": "~deepseek"
  },
+ "~deepseek/deepseek-flash-latest:tee": {
+  "context": 1048576,
+  "created": "2026-09-14",
+  "input": 0.3,
+  "output": 1.2,
+  "provider": "~deepseek"
+ },
  "~deepseek/deepseek-pro-latest": {
   "context": 1048576,
   "created": "2026-09-14",
-  "input": 0.1235,
+  "input": 0.2942,
   "output": 4.4,
   "provider": "~deepseek"
  },
  "~deepseek/deepseek-v4-flash-latest": {
   "context": 1048576,
   "created": "2026-08-01",
-  "input": 0.0453,
-  "output": 0.136,
+  "input": 0.0456,
+  "output": 0.27,
   "provider": "~deepseek"
  },
  "~google/gemini-carbon-latest": {
@@ -3177,6 +3177,13 @@
   "output": 5.0,
   "provider": "~openai"
  },
+ "~recursive/flint-latest:free": {
+  "context": 262144,
+  "created": "2026-12-02",
+  "input": 0.0,
+  "output": 0.0,
+  "provider": "~recursive"
+ },
  "~x-ai/grok-latest": {
   "context": 500000,
   "created": "2026-07-08",
@@ -3189,6 +3196,13 @@
   "created": "2026-08-27",
   "input": 0.0356,
   "output": 0.0815,
+  "provider": "~z-ai"
+ },
+ "~z-ai/glm-flash-latest:tee": {
+  "context": 1048576,
+  "created": "2026-08-27",
+  "input": 0.08,
+  "output": 0.5,
   "provider": "~z-ai"
  },
  "~z-ai/glm-latest": {
