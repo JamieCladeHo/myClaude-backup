@@ -51,8 +51,8 @@
  "amazon/nova-2-lite-v1": {
   "context": 1000000,
   "created": "2025-12-02",
-  "input": 0.3,
-  "output": 2.5,
+  "input": 0.33,
+  "output": 2.75,
   "provider": "amazon"
  },
  "amazon/nova-lite-v1": {
@@ -82,13 +82,6 @@
   "input": 0.8,
   "output": 3.2,
   "provider": "amazon"
- },
- "anthracite-org/magnum-v4-72b": {
-  "context": 32768,
-  "created": "2024-10-22",
-  "input": 2.5,
-  "output": 5.0,
-  "provider": "anthracite-org"
  },
  "anthropic/claude-fable-5": {
   "context": 1000000,
@@ -158,6 +151,27 @@
   "created": "2026-10-07",
   "input": 0.05,
   "output": 0.25,
+  "provider": "anthropic"
+ },
+ "anthropic/claude-mythos-5": {
+  "context": 1000000,
+  "created": "2026-10-29",
+  "input": 10.0,
+  "output": 50.0,
+  "provider": "anthropic"
+ },
+ "anthropic/claude-mythos-5.1": {
+  "context": 1000000,
+  "created": "2026-10-29",
+  "input": 10.0,
+  "output": 50.0,
+  "provider": "anthropic"
+ },
+ "anthropic/claude-mythos-5.2": {
+  "context": 1000000,
+  "created": "2026-11-09",
+  "input": 8.0,
+  "output": 40.0,
   "provider": "anthropic"
  },
  "anthropic/claude-opus-4.1": {
@@ -429,8 +443,8 @@
  "deepseek/deepseek-v3.2": {
   "context": 163840,
   "created": "2025-12-01",
-  "input": 0.26,
-  "output": 0.38,
+  "input": 0.259,
+  "output": 0.8,
   "provider": "deepseek"
  },
  "deepseek/deepseek-v3.2-exp": {
@@ -471,21 +485,21 @@
  "deepseek/deepseek-v4-pro": {
   "context": 1048576,
   "created": "2026-04-24",
-  "input": 0.89,
-  "output": 1.5069,
+  "input": 0.3618,
+  "output": 1.578,
   "provider": "deepseek"
  },
  "deepseek/deepseek-v4-pro-0813": {
   "context": 1048576,
   "created": "2026-08-12",
-  "input": 0.2942,
+  "input": 0.1307,
   "output": 4.4,
   "provider": "deepseek"
  },
  "deepseek/deepseek-v4.1-flash": {
   "context": 1048576,
   "created": "2026-09-10",
-  "input": 0.0505,
+  "input": 0.0503,
   "output": 0.48,
   "provider": "deepseek"
  },
@@ -821,8 +835,8 @@
  "google/gemma-4-26b-a4b-it": {
   "context": 262144,
   "created": "2026-04-03",
-  "input": 0.0765,
-  "output": 0.255,
+  "input": 0.0675,
+  "output": 0.225,
   "provider": "google"
  },
  "google/gemma-4-26b-a4b-it:free": {
@@ -861,10 +875,10 @@
   "provider": "google"
  },
  "gryphe/mythomax-l2-13b": {
-  "context": 8192,
+  "context": 4096,
   "created": "2023-07-02",
-  "input": 0.3,
-  "output": 0.5,
+  "input": 0.08,
+  "output": 0.11,
   "provider": "gryphe"
  },
  "ibm-granite/granite-4.2-8b": {
@@ -891,8 +905,8 @@
  "inclusionai/ling-3.1-flash": {
   "context": 1048576,
   "created": "2026-10-02",
-  "input": 0.075,
-  "output": 0.225,
+  "input": 0.3,
+  "output": 0.9,
   "provider": "inclusionai"
  },
  "inclusionai/ling-3.2-air": {
@@ -950,13 +964,6 @@
   "input": 0.0,
   "output": 0.0,
   "provider": "liquid"
- },
- "mancer/weaver": {
-  "context": 8000,
-  "created": "2023-08-02",
-  "input": 0.3,
-  "output": 0.5,
-  "provider": "mancer"
  },
  "meta-llama/llama-3.1-70b-instruct": {
   "context": 131072,
@@ -1304,8 +1311,8 @@
  "moonshotai/kimi-k2.6": {
   "context": 262144,
   "created": "2026-04-20",
-  "input": 0.65,
-  "output": 3.41,
+  "input": 0.95,
+  "output": 4.0,
   "provider": "moonshotai"
  },
  "moonshotai/kimi-k2.7-code": {
@@ -1319,7 +1326,7 @@
   "context": 1048576,
   "created": "2026-07-16",
   "input": 0.192,
-  "output": 16.0,
+  "output": 15.9,
   "provider": "moonshotai"
  },
  "moonshotai/kimi-k3.1-pro": {
@@ -1791,6 +1798,13 @@
   "output": 15.0,
   "provider": "openai"
  },
+ "openai/gpt-5.6-cyber": {
+  "context": 400000,
+  "created": "2026-10-29",
+  "input": 12.5,
+  "output": 75.0,
+  "provider": "openai"
+ },
  "openai/gpt-5.6-luna": {
   "context": 1050000,
   "created": "2026-07-09",
@@ -2102,8 +2116,8 @@
  "openai/gpt-oss-120b": {
   "context": 131072,
   "created": "2025-08-05",
-  "input": 0.03,
-  "output": 0.187,
+  "input": 0.09,
+  "output": 0.36,
   "provider": "openai"
  },
  "openai/gpt-oss-120b:batch": {
@@ -2424,8 +2438,8 @@
  "qwen/qwen3.6-35b-a3b": {
   "context": 262144,
   "created": "2026-04-27",
-  "input": 0.116,
-  "output": 0.867,
+  "input": 0.109,
+  "output": 0.815,
   "provider": "qwen"
  },
  "qwen/qwen3.6-flash": {
@@ -2526,6 +2540,13 @@
   "output": 0.47,
   "provider": "qwen"
  },
+ "qwen/qwen4-35b-a3b": {
+  "context": 1048576,
+  "created": "2026-12-04",
+  "input": 0.06,
+  "output": 0.36,
+  "provider": "qwen"
+ },
  "qwen/qwen4-max": {
   "context": 1000000,
   "created": "2026-11-16",
@@ -2583,10 +2604,10 @@
   "provider": "relace"
  },
  "ricursiveai/ripple-65b-preview": {
-  "context": 1048576,
+  "context": 131072,
   "created": "2026-11-04",
-  "input": 0.1,
-  "output": 0.3,
+  "input": 0.2,
+  "output": 0.6,
   "provider": "ricursiveai"
  },
  "sakana/fugu-max": {
@@ -2645,6 +2666,13 @@
   "output": 0.0,
   "provider": "scaledown"
  },
+ "stealth/tinsel-alpha": {
+  "context": 1048576,
+  "created": "2026-12-04",
+  "input": 0.0,
+  "output": 0.0,
+  "provider": "stealth"
+ },
  "stepfun/step-3.7-flash": {
   "context": 256000,
   "created": "2026-05-28",
@@ -2690,8 +2718,8 @@
  "tencent/hy4": {
   "context": 1048576,
   "created": "2026-11-04",
-  "input": 0.417,
-  "output": 1.2505,
+  "input": 0.834,
+  "output": 2.501,
   "provider": "tencent"
  },
  "tencent/hy4-flash": {
@@ -2764,12 +2792,12 @@
   "output": 0.96,
   "provider": "thinkingmachines"
  },
- "undi95/remm-slerp-l2-13b": {
-  "context": 6144,
-  "created": "2023-07-22",
-  "input": 0.3,
-  "output": 0.5,
-  "provider": "undi95"
+ "tngtech/deepseek-r1t2-chimera": {
+  "context": 131072,
+  "created": "2025-07-08",
+  "input": 1.0,
+  "output": 2.625,
+  "provider": "tngtech"
  },
  "upstage/solar-mini-4-5": {
   "context": 524288,
@@ -3082,14 +3110,14 @@
  "~deepseek/deepseek-pro-latest": {
   "context": 1048576,
   "created": "2026-09-14",
-  "input": 0.2942,
+  "input": 0.1307,
   "output": 4.4,
   "provider": "~deepseek"
  },
  "~deepseek/deepseek-v4-flash-latest": {
   "context": 1048576,
   "created": "2026-08-01",
-  "input": 0.0456,
+  "input": 0.0458,
   "output": 0.27,
   "provider": "~deepseek"
  },
