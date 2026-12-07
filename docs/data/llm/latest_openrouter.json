@@ -321,11 +321,11 @@
   "output": 5.0,
   "provider": "anthropic"
  },
- "baidu/ernie-5.5-flash-preview:free": {
+ "baidu/ernie-5.5-flash-preview": {
   "context": 1024000,
   "created": "2026-11-10",
-  "input": 0.0,
-  "output": 0.0,
+  "input": 0.28,
+  "output": 1.13,
   "provider": "baidu"
  },
  "baidu/ernie-light-dt-1.0-intl": {
@@ -492,7 +492,7 @@
  "deepseek/deepseek-v4-pro-0813": {
   "context": 1048576,
   "created": "2026-08-12",
-  "input": 0.1307,
+  "input": 0.3,
   "output": 4.4,
   "provider": "deepseek"
  },
@@ -822,7 +822,7 @@
   "context": 131072,
   "created": "2025-03-12",
   "input": 0.08,
-  "output": 0.45,
+  "output": 0.16,
   "provider": "google"
  },
  "google/gemma-3-4b-it": {
@@ -835,8 +835,8 @@
  "google/gemma-4-26b-a4b-it": {
   "context": 262144,
   "created": "2026-04-03",
-  "input": 0.0675,
-  "output": 0.225,
+  "input": 0.09,
+  "output": 0.3,
   "provider": "google"
  },
  "google/gemma-4-26b-a4b-it:free": {
@@ -1780,8 +1780,8 @@
  "openai/gpt-5.6-sol": {
   "context": 1050000,
   "created": "2026-07-09",
-  "input": 5.0,
-  "output": 30.0,
+  "input": 5.5,
+  "output": 33.0,
   "provider": "openai"
  },
  "openai/gpt-5.6-sol-pro": {
@@ -2347,8 +2347,8 @@
  "qwen/qwen3.5-9b": {
   "context": 262144,
   "created": "2026-03-10",
-  "input": 0.085,
-  "output": 0.125,
+  "input": 0.083,
+  "output": 0.122,
   "provider": "qwen"
  },
  "qwen/qwen3.5-flash-02-23": {
@@ -2844,8 +2844,8 @@
  "xiaomi/mimo-v2.6-flash-mopd": {
   "context": 1048576,
   "created": "2026-11-23",
-  "input": 0.25,
-  "output": 0.5,
+  "input": 0.5,
+  "output": 1.0,
   "provider": "xiaomi"
  },
  "xiaomi/mimo-v2.6-pro": {
@@ -2949,8 +2949,8 @@
  "z-ai/glm-5.3-flash": {
   "context": 1048576,
   "created": "2026-08-26",
-  "input": 0.15,
-  "output": 0.5,
+  "input": 0.0356,
+  "output": 0.0815,
   "provider": "z-ai"
  },
  "z-ai/glm-5.3-flash:batch": {
@@ -3054,7 +3054,7 @@
  "~deepseek/deepseek-pro-latest": {
   "context": 1048576,
   "created": "2026-09-14",
-  "input": 0.1307,
+  "input": 0.3,
   "output": 4.4,
   "provider": "~deepseek"
  },

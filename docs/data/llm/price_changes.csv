@@ -2713,3 +2713,13 @@ date,source,model,provider,input_usd_per_mtok,output_usd_per_mtok,event
 2026-12-06,openrouter,openai/gpt-3.5-turbo-0613,openai,,,removed
 2026-12-06,openrouter,openai/gpt-3.5-turbo-16k,openai,,,removed
 2026-12-06,openrouter,openai/gpt-4,openai,,,removed
+2026-12-07,openrouter,xiaomi/mimo-v2.6-flash-mopd,xiaomi,0.5,1.0,change
+2026-12-07,openrouter,baidu/ernie-5.5-flash-preview,baidu,0.28,1.13,new
+2026-12-07,openrouter,~deepseek/deepseek-pro-latest,~deepseek,0.3,4.4,change
+2026-12-07,openrouter,z-ai/glm-5.3-flash,z-ai,0.0356,0.0815,change
+2026-12-07,openrouter,deepseek/deepseek-v4-pro-0813,deepseek,0.3,4.4,change
+2026-12-07,openrouter,openai/gpt-5.6-sol,openai,5.5,33.0,change
+2026-12-07,openrouter,google/gemma-4-26b-a4b-it,google,0.09,0.3,change
+2026-12-07,openrouter,qwen/qwen3.5-9b,qwen,0.083,0.122,change
+2026-12-07,openrouter,google/gemma-3-27b-it,google,0.08,0.16,change
+2026-12-07,openrouter,baidu/ernie-5.5-flash-preview:free,baidu,,,removed
