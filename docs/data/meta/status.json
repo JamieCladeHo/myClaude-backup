@@ -1,39 +1,39 @@
 {
- "_updated": "2026-12-08T11:51:26+00:00",
+ "_updated": "2026-12-09T12:45:05+00:00",
  "azure": {
   "generations": 9,
   "gpu_types": 7,
-  "last_error": "2026-12-08: HTTP Error 429: Too Many Requests",
+  "last_error": "2026-12-09: HTTP Error 429: Too Many Requests",
   "last_success": "2026-12-07",
   "ok": false
  },
  "litellm": {
-  "events": 0,
-  "last_success": "2026-12-08",
-  "models": 475,
+  "events": 14,
+  "last_success": "2026-12-09",
+  "models": 485,
   "ok": true
  },
  "openrouter": {
-  "events": 18,
-  "last_success": "2026-12-08",
-  "models": 461,
+  "events": 26,
+  "last_success": "2026-12-09",
+  "models": 466,
   "ok": true
  },
  "openrouter_usage": {
-  "last_success": "2026-12-08",
+  "last_success": "2026-12-09",
   "ok": true,
   "source": "archive (未设置 OPENROUTER_API_KEY)",
   "through": "2026-12-06"
  },
  "skypilot": {
   "dates": 1,
-  "last_success": "2026-12-08",
+  "last_success": "2026-12-09",
   "ok": true,
   "stale_skipped": 4
  },
  "vast": {
-  "gpu_types": 8,
-  "last_success": "2026-12-08",
+  "gpu_types": 7,
+  "last_success": "2026-12-09",
   "offers": 64,
   "ok": true
  }

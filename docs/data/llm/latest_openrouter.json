@@ -48,6 +48,13 @@
   "output": 3.0,
   "provider": "amazon"
  },
+ "amazon/ergo-1.0:tee": {
+  "context": 1048576,
+  "created": "2026-12-01",
+  "input": 0.765,
+  "output": 2.385,
+  "provider": "amazon"
+ },
  "amazon/nova-2-lite-v1": {
   "context": 1000000,
   "created": "2025-12-02",
@@ -478,21 +485,21 @@
  "deepseek/deepseek-v4-pro": {
   "context": 1048576,
   "created": "2026-04-24",
-  "input": 0.89,
-  "output": 1.5069,
+  "input": 0.8688,
+  "output": 1.5217,
   "provider": "deepseek"
  },
  "deepseek/deepseek-v4-pro-0813": {
   "context": 1048576,
   "created": "2026-08-12",
-  "input": 0.3,
+  "input": 0.1805,
   "output": 4.4,
   "provider": "deepseek"
  },
  "deepseek/deepseek-v4.1-flash": {
   "context": 1048576,
   "created": "2026-09-10",
-  "input": 0.0503,
+  "input": 0.12,
   "output": 0.48,
   "provider": "deepseek"
  },
@@ -797,6 +804,13 @@
   "output": 3.75,
   "provider": "google"
  },
+ "google/gemini-nano-banana-3": {
+  "context": 131072,
+  "created": "2026-12-08",
+  "input": 1.5,
+  "output": 7.5,
+  "provider": "google"
+ },
  "google/gemini-omni-1.1-flash": {
   "context": 131072,
   "created": "2026-11-04",
@@ -842,8 +856,8 @@
  "google/gemma-4-26b-a4b-it": {
   "context": 262144,
   "created": "2026-04-03",
-  "input": 0.0445,
-  "output": 0.1633,
+  "input": 0.09,
+  "output": 0.27,
   "provider": "google"
  },
  "google/gemma-4-26b-a4b-it:free": {
@@ -856,8 +870,8 @@
  "google/gemma-4-26b-a4b-it:tee": {
   "context": 262144,
   "created": "2026-04-03",
-  "input": 0.045,
-  "output": 0.165,
+  "input": 0.0433,
+  "output": 0.159,
   "provider": "google"
  },
  "google/gemma-4-31b-it": {
@@ -872,6 +886,13 @@
   "created": "2026-04-02",
   "input": 0.0,
   "output": 0.0,
+  "provider": "google"
+ },
+ "google/gemma-4-31b-it:tee": {
+  "context": 131072,
+  "created": "2026-04-02",
+  "input": 0.096,
+  "output": 0.296,
   "provider": "google"
  },
  "google/lyria-3-clip-preview": {
@@ -1040,6 +1061,13 @@
   "created": "2026-11-09",
   "input": 0.1,
   "output": 0.5,
+  "provider": "meta"
+ },
+ "meta/muse-ember-1.1:free": {
+  "context": 1048576,
+  "created": "2026-12-08",
+  "input": 0.0,
+  "output": 0.0,
   "provider": "meta"
  },
  "meta/muse-glimmer-30b": {
@@ -1402,8 +1430,8 @@
  "nvidia/nemotron-3-ultra-550b-a55b": {
   "context": 262144,
   "created": "2026-06-04",
-  "input": 0.25,
-  "output": 2.0,
+  "input": 0.6,
+  "output": 2.4,
   "provider": "nvidia"
  },
  "nvidia/nemotron-3-ultra-550b-a55b:free": {
@@ -2256,8 +2284,8 @@
  "qwen/qwen3-235b-a22b-2507": {
   "context": 262144,
   "created": "2025-07-21",
-  "input": 0.14,
-  "output": 0.8,
+  "input": 0.09,
+  "output": 0.55,
   "provider": "qwen"
  },
  "qwen/qwen3-30b-a3b": {
@@ -2291,8 +2319,8 @@
  "qwen/qwen3-coder-30b-a3b-instruct": {
   "context": 262144,
   "created": "2025-07-31",
-  "input": 0.07,
-  "output": 0.28,
+  "input": 0.15,
+  "output": 0.6,
   "provider": "qwen"
  },
  "qwen/qwen3-coder-flash": {
@@ -2351,6 +2379,13 @@
   "output": 2.6,
   "provider": "qwen"
  },
+ "qwen/qwen3.5-27b:tee": {
+  "context": 262144,
+  "created": "2026-02-25",
+  "input": 0.18,
+  "output": 1.5,
+  "provider": "qwen"
+ },
  "qwen/qwen3.5-35b-a3b": {
   "context": 262144,
   "created": "2026-02-25",
@@ -2368,8 +2403,8 @@
  "qwen/qwen3.5-9b": {
   "context": 262144,
   "created": "2026-03-10",
-  "input": 0.083,
-  "output": 0.122,
+  "input": 0.085,
+  "output": 0.125,
   "provider": "qwen"
  },
  "qwen/qwen3.5-flash-02-23": {
@@ -2396,7 +2431,14 @@
  "qwen/qwen3.6-27b": {
   "context": 262144,
   "created": "2026-04-27",
-  "input": 0.25,
+  "input": 0.249,
+  "output": 2.43,
+  "provider": "qwen"
+ },
+ "qwen/qwen3.6-27b:tee": {
+  "context": 262144,
+  "created": "2026-04-27",
+  "input": 0.249,
   "output": 2.43,
   "provider": "qwen"
  },
@@ -2470,6 +2512,13 @@
   "output": 2.0,
   "provider": "qwen"
  },
+ "qwen/qwen3.8-27b:tee": {
+  "context": 262144,
+  "created": "2026-08-14",
+  "input": 0.034,
+  "output": 1.25,
+  "provider": "qwen"
+ },
  "qwen/qwen3.8-flash": {
   "context": 1000000,
   "created": "2026-08-26",
@@ -2508,8 +2557,8 @@
  "qwen/qwen4-35b-a3b": {
   "context": 1048576,
   "created": "2026-12-04",
-  "input": 0.06,
-  "output": 0.36,
+  "input": 0.024,
+  "output": 0.144,
   "provider": "qwen"
  },
  "qwen/qwen4-35b-a3b:tee": {
@@ -2638,13 +2687,6 @@
   "output": 0.0,
   "provider": "scaledown"
  },
- "stealth/tinsel-alpha": {
-  "context": 1048576,
-  "created": "2026-12-04",
-  "input": 0.0,
-  "output": 0.0,
-  "provider": "stealth"
- },
  "stepfun/step-3.7-flash": {
   "context": 256000,
   "created": "2026-05-28",
@@ -2701,13 +2743,6 @@
   "output": 0.281,
   "provider": "tencent"
  },
- "tencent/hy4-preview": {
-  "context": 1048576,
-  "created": "2026-08-28",
-  "input": 0.834,
-  "output": 2.501,
-  "provider": "tencent"
- },
  "thedrummer/cydonia-24b-v4.1": {
   "context": 131072,
   "created": "2025-09-27",
@@ -2739,15 +2774,15 @@
  "thinkingmachines/inkling-2-mini": {
   "context": 1048576,
   "created": "2026-11-21",
-  "input": 0.0248,
-  "output": 0.099,
+  "input": 0.06,
+  "output": 0.24,
   "provider": "thinkingmachines"
  },
  "thinkingmachines/inkling-2-mini:tee": {
   "context": 262144,
   "created": "2026-11-21",
-  "input": 0.025,
-  "output": 0.1,
+  "input": 0.0241,
+  "output": 0.0965,
   "provider": "thinkingmachines"
  },
  "thinkingmachines/inkling-2-small": {
@@ -2963,15 +2998,15 @@
  "z-ai/glm-5.1": {
   "context": 204800,
   "created": "2026-04-07",
-  "input": 1.4,
-  "output": 4.4,
+  "input": 0.9394,
+  "output": 2.9524,
   "provider": "z-ai"
  },
  "z-ai/glm-5.1:tee": {
   "context": 202752,
   "created": "2026-04-07",
-  "input": 0.85,
-  "output": 2.75,
+  "input": 0.94,
+  "output": 2.95,
   "provider": "z-ai"
  },
  "z-ai/glm-5.2": {
@@ -2991,8 +3026,8 @@
  "z-ai/glm-5.3-flash": {
   "context": 1048576,
   "created": "2026-08-26",
-  "input": 0.0399,
-  "output": 0.0784,
+  "input": 0.042,
+  "output": 0.184,
   "provider": "z-ai"
  },
  "z-ai/glm-5.3-flash:batch": {
@@ -3096,7 +3131,7 @@
  "~deepseek/deepseek-pro-latest": {
   "context": 1048576,
   "created": "2026-09-14",
-  "input": 0.3,
+  "input": 0.1805,
   "output": 4.4,
   "provider": "~deepseek"
  },

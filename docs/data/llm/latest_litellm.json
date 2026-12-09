@@ -223,14 +223,32 @@
  },
  "dashscope/deepseek-v4-flash-0731": {
   "context": 1000000,
-  "input": 0.2,
-  "output": 0.4,
+  "input": 0.44,
+  "output": 1.32,
   "provider": "dashscope"
  },
  "dashscope/deepseek-v4-pro": {
   "context": 1000000,
   "input": 2.4,
   "output": 4.8,
+  "provider": "dashscope"
+ },
+ "dashscope/deepseek-v4-pro-0813": {
+  "context": 1000000,
+  "input": 1.32,
+  "output": 3.96,
+  "provider": "dashscope"
+ },
+ "dashscope/deepseek-v4.1-flash": {
+  "context": 1000000,
+  "input": 0.3,
+  "output": 1.2,
+  "provider": "dashscope"
+ },
+ "dashscope/deepseek-v4.1-flash-1017": {
+  "context": 1000000,
+  "input": 0.3,
+  "output": 1.2,
   "provider": "dashscope"
  },
  "dashscope/glm-5.1": {
@@ -245,10 +263,34 @@
   "output": 4.4,
   "provider": "dashscope"
  },
+ "dashscope/glm-5.2-fast-preview": {
+  "context": 1048576,
+  "input": 2.8,
+  "output": 8.8,
+  "provider": "dashscope"
+ },
+ "dashscope/glm-5.3": {
+  "context": 1048576,
+  "input": 1.4,
+  "output": 4.4,
+  "provider": "dashscope"
+ },
  "dashscope/kimi-k2.7-code": {
   "context": 229376,
   "input": 0.95,
   "output": 4.0,
+  "provider": "dashscope"
+ },
+ "dashscope/kimi-k3": {
+  "context": 1048576,
+  "input": 3.0,
+  "output": 15.0,
+  "provider": "dashscope"
+ },
+ "dashscope/kimi-k3.1-pro": {
+  "context": 1048576,
+  "input": 2.0,
+  "output": 10.0,
   "provider": "dashscope"
  },
  "dashscope/qwen-coder": {
@@ -261,12 +303,6 @@
   "context": 30720,
   "input": 1.6,
   "output": 6.4,
-  "provider": "dashscope"
- },
- "dashscope/qwen-plus": {
-  "context": 129024,
-  "input": 0.4,
-  "output": 1.2,
   "provider": "dashscope"
  },
  "dashscope/qwen-plus-2025-01-25": {
@@ -347,7 +383,31 @@
   "output": 2.87,
   "provider": "dashscope"
  },
+ "dashscope/qwen3.5-flash": {
+  "context": 991808,
+  "input": 0.1,
+  "output": 0.4,
+  "provider": "dashscope"
+ },
+ "dashscope/qwen3.5-flash-2026-02-23": {
+  "context": 991808,
+  "input": 0.1,
+  "output": 0.4,
+  "provider": "dashscope"
+ },
  "dashscope/qwen3.7-max": {
+  "context": 991808,
+  "input": 2.5,
+  "output": 7.5,
+  "provider": "dashscope"
+ },
+ "dashscope/qwen3.7-max-2026-05-20": {
+  "context": 991808,
+  "input": 2.5,
+  "output": 7.5,
+  "provider": "dashscope"
+ },
+ "dashscope/qwen3.7-max-2026-06-08": {
   "context": 991808,
   "input": 2.5,
   "output": 7.5,
@@ -2215,8 +2275,8 @@
  },
  "perplexity/openai/gpt-5.6-sol": {
   "context": "",
-  "input": 4.0,
-  "output": 20.0,
+  "input": 5.0,
+  "output": 30.0,
   "provider": "perplexity"
  },
  "perplexity/openai/gpt-5.6-terra": {
