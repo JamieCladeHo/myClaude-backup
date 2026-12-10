@@ -2781,3 +2781,16 @@ date,source,model,provider,input_usd_per_mtok,output_usd_per_mtok,event
 2026-12-09,openrouter,qwen/qwen3-235b-a22b-2507,qwen,0.09,0.55,change
 2026-12-09,openrouter,stealth/tinsel-alpha,stealth,,,removed
 2026-12-09,openrouter,tencent/hy4-preview,tencent,,,removed
+2026-12-10,openrouter,minimax/minimax-m3.1-flash,minimax,0.075,0.3,change
+2026-12-10,openrouter,deepseek/deepseek-v4.1-flash-1017,deepseek,0.045,0.25,change
+2026-12-10,openrouter,~deepseek/deepseek-pro-latest,~deepseek,0.1247,4.4,change
+2026-12-10,openrouter,~z-ai/glm-flash-latest,~z-ai,0.0356,0.0784,change
+2026-12-10,openrouter,z-ai/glm-5.3-flash,z-ai,0.105,0.34,change
+2026-12-10,openrouter,deepseek/deepseek-v4-pro-0813,deepseek,0.1247,4.4,change
+2026-12-10,openrouter,nvidia/nemotron-3.5-lightning,nvidia,0.025,0.1,change
+2026-12-10,openrouter,deepseek/deepseek-v4-flash-0731,deepseek,0.06,0.18,change
+2026-12-10,openrouter,thinkingmachines/inkling,thinkingmachines,1.25,5.0625,change
+2026-12-10,openrouter,nvidia/nemotron-3-ultra-550b-a55b,nvidia,0.3,1.2,change
+2026-12-10,openrouter,qwen/qwen3.6-35b-a3b,qwen,0.116,0.869,change
+2026-12-10,openrouter,deepseek/deepseek-v4-pro,deepseek,0.7758,1.5781,change
+2026-12-10,openrouter,particle-ai/particle-1:free,particle-ai,,,removed
