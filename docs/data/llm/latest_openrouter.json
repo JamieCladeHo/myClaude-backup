@@ -51,8 +51,8 @@
  "amazon/ergo-1.0:tee": {
   "context": 1048576,
   "created": "2026-12-01",
-  "input": 0.765,
-  "output": 2.385,
+  "input": 0.6375,
+  "output": 1.9875,
   "provider": "amazon"
  },
  "amazon/nova-2-lite-v1": {
@@ -1164,8 +1164,8 @@
  "minimax/minimax-m3.1-flash": {
   "context": 1048576,
   "created": "2026-10-19",
-  "input": 0.075,
-  "output": 0.3,
+  "input": 0.15,
+  "output": 0.6,
   "provider": "minimax"
  },
  "minimax/minimax-m3:batch": {
@@ -2291,8 +2291,8 @@
  "qwen/qwen3-vl-235b-a22b-instruct": {
   "context": 262144,
   "created": "2025-09-23",
-  "input": 0.21,
-  "output": 1.9,
+  "input": 0.2,
+  "output": 0.88,
   "provider": "qwen"
  },
  "qwen/qwen3-vl-30b-a3b-instruct": {
@@ -2340,8 +2340,8 @@
  "qwen/qwen3.5-397b-a17b": {
   "context": 262144,
   "created": "2026-02-16",
-  "input": 0.45,
-  "output": 3.0,
+  "input": 0.6,
+  "output": 3.6,
   "provider": "qwen"
  },
  "qwen/qwen3.5-9b": {
@@ -2389,8 +2389,8 @@
  "qwen/qwen3.6-35b-a3b": {
   "context": 262144,
   "created": "2026-04-27",
-  "input": 0.12,
-  "output": 0.9,
+  "input": 0.117,
+  "output": 0.878,
   "provider": "qwen"
  },
  "qwen/qwen3.6-flash": {
@@ -2445,8 +2445,8 @@
  "qwen/qwen3.8-27b": {
   "context": 1024000,
   "created": "2026-08-14",
-  "input": 0.06,
-  "output": 1.96,
+  "input": 0.04,
+  "output": 1.35,
   "provider": "qwen"
  },
  "qwen/qwen3.8-27b:batch": {
@@ -2508,8 +2508,8 @@
  "qwen/qwen4-35b-a3b:tee": {
   "context": 1048576,
   "created": "2026-12-04",
-  "input": 0.039,
-  "output": 0.29,
+  "input": 0.029,
+  "output": 0.175,
   "provider": "qwen"
  },
  "qwen/qwen4-max": {
@@ -2949,8 +2949,8 @@
  "z-ai/glm-5.2": {
   "context": 1048576,
   "created": "2026-06-16",
-  "input": 0.007,
-  "output": 5.8,
+  "input": 0.62,
+  "output": 2.42,
   "provider": "z-ai"
  },
  "z-ai/glm-5.3": {
@@ -3124,8 +3124,8 @@
  "~moonshotai/kimi-pro-latest": {
   "context": 1048576,
   "created": "2026-11-30",
-  "input": 0.2403,
-  "output": 8.1523,
+  "input": 0.253,
+  "output": 8.1,
   "provider": "~moonshotai"
  },
  "~openai/gpt-astra-latest": {
@@ -3181,7 +3181,7 @@
   "context": 1048576,
   "created": "2026-08-27",
   "input": 0.0356,
-  "output": 0.0784,
+  "output": 0.0815,
   "provider": "~z-ai"
  },
  "~z-ai/glm-flash-latest:tee": {
