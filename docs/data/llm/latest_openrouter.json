@@ -485,8 +485,8 @@
  "deepseek/deepseek-v4-pro": {
   "context": 1048576,
   "created": "2026-04-24",
-  "input": 0.89,
-  "output": 1.5069,
+  "input": 0.774,
+  "output": 1.5863,
   "provider": "deepseek"
  },
  "deepseek/deepseek-v4-pro-0813": {
@@ -499,15 +499,15 @@
  "deepseek/deepseek-v4.1-flash": {
   "context": 1048576,
   "created": "2026-09-10",
-  "input": 0.14,
-  "output": 0.42,
+  "input": 0.05,
+  "output": 0.48,
   "provider": "deepseek"
  },
  "deepseek/deepseek-v4.1-flash-1017": {
   "context": 1048576,
   "created": "2026-10-17",
-  "input": 0.15,
-  "output": 0.6,
+  "input": 0.026,
+  "output": 0.26,
   "provider": "deepseek"
  },
  "deepseek/deepseek-v4.1-flash-1017:batch": {
@@ -522,6 +522,13 @@
   "created": "2026-10-17",
   "input": 0.3,
   "output": 1.2,
+  "provider": "deepseek"
+ },
+ "deepseek/deepseek-v4.1-flash-1214": {
+  "context": 1048576,
+  "created": "2026-12-14",
+  "input": 0.15,
+  "output": 0.6,
   "provider": "deepseek"
  },
  "deepseek/deepseek-v4.1-flash:batch": {
@@ -856,8 +863,8 @@
  "google/gemma-4-26b-a4b-it": {
   "context": 262144,
   "created": "2026-04-03",
-  "input": 0.0675,
-  "output": 0.2025,
+  "input": 0.09,
+  "output": 0.27,
   "provider": "google"
  },
  "google/gemma-4-26b-a4b-it:free": {
@@ -1073,8 +1080,8 @@
  "meta/muse-glimmer-30b": {
   "context": 131072,
   "created": "2026-08-09",
-  "input": 0.3,
-  "output": 1.2,
+  "input": 0.13,
+  "output": 0.9,
   "provider": "meta"
  },
  "meta/muse-glimmer-30b:batch": {
@@ -1164,8 +1171,8 @@
  "minimax/minimax-m3.1-flash": {
   "context": 1048576,
   "created": "2026-10-19",
-  "input": 0.15,
-  "output": 0.6,
+  "input": 0.075,
+  "output": 0.3,
   "provider": "minimax"
  },
  "minimax/minimax-m3:batch": {
@@ -1346,7 +1353,7 @@
  "moonshotai/kimi-k3.1-pro": {
   "context": 1048576,
   "created": "2026-10-23",
-  "input": 0.253,
+  "input": 0.21,
   "output": 8.1,
   "provider": "moonshotai"
  },
@@ -1444,8 +1451,8 @@
  "nvidia/nemotron-3.5-lightning": {
   "context": 1048576,
   "created": "2026-08-11",
-  "input": 0.05,
-  "output": 0.16,
+  "input": 0.02,
+  "output": 0.09,
   "provider": "nvidia"
  },
  "nvidia/nemotron-3.5-lightning:free": {
@@ -1794,8 +1801,8 @@
  "openai/gpt-5.6-sol": {
   "context": 1050000,
   "created": "2026-07-09",
-  "input": 5.5,
-  "output": 33.0,
+  "input": 5.0,
+  "output": 30.0,
   "provider": "openai"
  },
  "openai/gpt-5.6-sol-pro": {
@@ -2375,8 +2382,8 @@
  "qwen/qwen3.6-27b": {
   "context": 262144,
   "created": "2026-04-27",
-  "input": 0.249,
-  "output": 2.43,
+  "input": 0.32,
+  "output": 3.2,
   "provider": "qwen"
  },
  "qwen/qwen3.6-27b:tee": {
@@ -2389,8 +2396,8 @@
  "qwen/qwen3.6-35b-a3b": {
   "context": 262144,
   "created": "2026-04-27",
-  "input": 0.117,
-  "output": 0.878,
+  "input": 0.12,
+  "output": 0.9,
   "provider": "qwen"
  },
  "qwen/qwen3.6-flash": {
@@ -2424,8 +2431,8 @@
  "qwen/qwen3.7-plus": {
   "context": 1000000,
   "created": "2026-06-03",
-  "input": 0.2208,
-  "output": 0.8808,
+  "input": 0.32,
+  "output": 1.28,
   "provider": "qwen"
  },
  "qwen/qwen3.7-plus:batch": {
@@ -2445,8 +2452,8 @@
  "qwen/qwen3.8-27b": {
   "context": 1024000,
   "created": "2026-08-14",
-  "input": 0.04,
-  "output": 1.35,
+  "input": 0.45,
+  "output": 3.0,
   "provider": "qwen"
  },
  "qwen/qwen3.8-27b:batch": {
@@ -2536,7 +2543,7 @@
  "reflection/beam-1.0-501b-a23b": {
   "context": 1048576,
   "created": "2026-10-16",
-  "input": 0.3,
+  "input": 0.25,
   "output": 1.0,
   "provider": "reflection"
  },
@@ -2711,8 +2718,8 @@
  "thinkingmachines/inkling-2-mini": {
   "context": 1048576,
   "created": "2026-11-21",
-  "input": 0.06,
-  "output": 0.24,
+  "input": 0.075,
+  "output": 0.3,
   "provider": "thinkingmachines"
  },
  "thinkingmachines/inkling-2-mini:tee": {
@@ -2907,8 +2914,8 @@
  "z-ai/glm-4.7": {
   "context": 202752,
   "created": "2025-12-22",
-  "input": 0.4,
-  "output": 1.75,
+  "input": 0.6,
+  "output": 2.2,
   "provider": "z-ai"
  },
  "z-ai/glm-4.7-flash": {
@@ -2935,8 +2942,8 @@
  "z-ai/glm-5.1": {
   "context": 204800,
   "created": "2026-04-07",
-  "input": 0.9394,
-  "output": 2.9524,
+  "input": 1.4,
+  "output": 4.4,
   "provider": "z-ai"
  },
  "z-ai/glm-5.1:tee": {
@@ -3009,6 +3016,13 @@
   "output": 1.249,
   "provider": "z-ai"
  },
+ "z-ai/glm-5.3:free": {
+  "context": 1048576,
+  "created": "2026-08-18",
+  "input": 0.0,
+  "output": 0.0,
+  "provider": "z-ai"
+ },
  "z-ai/glm-5.4": {
   "context": 1048576,
   "created": "2026-12-02",
@@ -3054,8 +3068,8 @@
  "~deepseek/deepseek-flash-latest": {
   "context": 1048576,
   "created": "2026-09-14",
-  "input": 0.026,
-  "output": 0.26,
+  "input": 0.1,
+  "output": 0.4,
   "provider": "~deepseek"
  },
  "~deepseek/deepseek-flash-latest:tee": {
@@ -3124,7 +3138,7 @@
  "~moonshotai/kimi-pro-latest": {
   "context": 1048576,
   "created": "2026-11-30",
-  "input": 0.253,
+  "input": 0.21,
   "output": 8.1,
   "provider": "~moonshotai"
  },
@@ -3196,6 +3210,13 @@
   "created": "2026-08-19",
   "input": 1.2,
   "output": 4.0,
+  "provider": "~z-ai"
+ },
+ "~z-ai/glm-latest:free": {
+  "context": 1048576,
+  "created": "2026-08-19",
+  "input": 0.0,
+  "output": 0.0,
   "provider": "~z-ai"
  }
 }
