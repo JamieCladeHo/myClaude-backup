@@ -845,6 +845,12 @@
   "output": 0.0,
   "provider": "gemini"
  },
+ "gemini/lyria-4": {
+  "context": 1048576,
+  "input": 0.0,
+  "output": 0.0,
+  "provider": "gemini"
+ },
  "gemini/lyria-realtime-exp": {
   "context": 1048576,
   "input": 0.0,
