@@ -2906,3 +2906,16 @@ date,source,model,provider,input_usd_per_mtok,output_usd_per_mtok,event
 2026-12-16,openrouter,qwen/qwen3.5-35b-a3b,qwen,0.065,0.75,change
 2026-12-16,openrouter,deepseek/deepseek-chat,deepseek,0.2574,1.0287,change
 2026-12-16,openrouter,meta/muse-ember-1.1:free,meta,,,removed
+2026-12-17,openrouter,juice/juice-1,juice,3.2,17.6,change
+2026-12-17,openrouter,deepseek/deepseek-v4.1-flash-1214,deepseek,0.034,0.46,change
+2026-12-17,openrouter,deepseek/deepseek-v4.1-flash-1214:batch,deepseek,0.05,0.15,change
+2026-12-17,openrouter,qwen/qwen4-35b-a3b,qwen,0.02,0.15,change
+2026-12-17,openrouter,reflection/beam-1.0-501b-a23b,reflection,0.26,1.0,change
+2026-12-17,openrouter,~deepseek/deepseek-pro-latest,~deepseek,1.32,3.96,change
+2026-12-17,openrouter,~deepseek/deepseek-flash-latest,~deepseek,0.034,0.46,change
+2026-12-17,openrouter,deepseek/deepseek-v4-pro-0813,deepseek,1.32,3.96,change
+2026-12-17,openrouter,nvidia/nemotron-3-ultra-550b-a55b,nvidia,0.3,1.2,change
+2026-12-17,openrouter,qwen/qwen3.5-397b-a17b,qwen,0.45,3.0,change
+2026-12-17,openrouter,qwen/qwen3-vl-235b-a22b-instruct,qwen,0.21,1.9,change
+2026-12-17,openrouter,qwen/qwen3-next-80b-a3b-instruct,qwen,0.1,1.1,change
+2026-12-17,openrouter,qwen/qwen3.8-flash-next,qwen,,,removed

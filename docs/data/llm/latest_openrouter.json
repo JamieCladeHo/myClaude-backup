@@ -492,8 +492,8 @@
  "deepseek/deepseek-v4-pro-0813": {
   "context": 1048576,
   "created": "2026-08-12",
-  "input": 0.66,
-  "output": 1.98,
+  "input": 1.32,
+  "output": 3.96,
   "provider": "deepseek"
  },
  "deepseek/deepseek-v4.1-flash": {
@@ -527,15 +527,15 @@
  "deepseek/deepseek-v4.1-flash-1214": {
   "context": 1048576,
   "created": "2026-12-14",
-  "input": 0.15,
-  "output": 0.6,
+  "input": 0.034,
+  "output": 0.46,
   "provider": "deepseek"
  },
  "deepseek/deepseek-v4.1-flash-1214:batch": {
   "context": 1048576,
   "created": "2026-12-14",
   "input": 0.05,
-  "output": 0.2,
+  "output": 0.15,
   "provider": "deepseek"
  },
  "deepseek/deepseek-v4.1-flash:batch": {
@@ -996,8 +996,8 @@
  "juice/juice-1": {
   "context": 32000,
   "created": "2026-12-15",
-  "input": 4.0,
-  "output": 22.0,
+  "input": 3.2,
+  "output": 17.6,
   "provider": "juice"
  },
  "kt/midm-k-3.0-pro": {
@@ -1451,8 +1451,8 @@
  "nvidia/nemotron-3-ultra-550b-a55b": {
   "context": 262144,
   "created": "2026-06-04",
-  "input": 0.5,
-  "output": 2.2,
+  "input": 0.3,
+  "output": 1.2,
   "provider": "nvidia"
  },
  "nvidia/nemotron-3-ultra-550b-a55b:free": {
@@ -2305,15 +2305,15 @@
  "qwen/qwen3-next-80b-a3b-instruct": {
   "context": 262144,
   "created": "2025-09-11",
-  "input": 0.09,
+  "input": 0.1,
   "output": 1.1,
   "provider": "qwen"
  },
  "qwen/qwen3-vl-235b-a22b-instruct": {
   "context": 262144,
   "created": "2025-09-23",
-  "input": 0.2,
-  "output": 0.88,
+  "input": 0.21,
+  "output": 1.9,
   "provider": "qwen"
  },
  "qwen/qwen3-vl-30b-a3b-instruct": {
@@ -2361,8 +2361,8 @@
  "qwen/qwen3.5-397b-a17b": {
   "context": 262144,
   "created": "2026-02-16",
-  "input": 0.6,
-  "output": 3.6,
+  "input": 0.45,
+  "output": 3.0,
   "provider": "qwen"
  },
  "qwen/qwen3.5-9b": {
@@ -2491,13 +2491,6 @@
   "output": 0.47,
   "provider": "qwen"
  },
- "qwen/qwen3.8-flash-next": {
-  "context": 262144,
-  "created": "2026-12-15",
-  "input": 0.15,
-  "output": 0.5,
-  "provider": "qwen"
- },
  "qwen/qwen3.8-max-0902": {
   "context": 1000000,
   "created": "2026-09-03",
@@ -2529,8 +2522,8 @@
  "qwen/qwen4-35b-a3b": {
   "context": 1048576,
   "created": "2026-12-04",
-  "input": 0.024,
-  "output": 0.144,
+  "input": 0.02,
+  "output": 0.15,
   "provider": "qwen"
  },
  "qwen/qwen4-35b-a3b:tee": {
@@ -2564,7 +2557,7 @@
  "reflection/beam-1.0-501b-a23b": {
   "context": 1048576,
   "created": "2026-10-16",
-  "input": 0.3,
+  "input": 0.26,
   "output": 1.0,
   "provider": "reflection"
  },
@@ -3096,8 +3089,8 @@
  "~deepseek/deepseek-flash-latest": {
   "context": 1048576,
   "created": "2026-09-14",
-  "input": 0.15,
-  "output": 0.6,
+  "input": 0.034,
+  "output": 0.46,
   "provider": "~deepseek"
  },
  "~deepseek/deepseek-flash-latest:tee": {
@@ -3110,8 +3103,8 @@
  "~deepseek/deepseek-pro-latest": {
   "context": 1048576,
   "created": "2026-09-14",
-  "input": 0.66,
-  "output": 1.98,
+  "input": 1.32,
+  "output": 3.96,
   "provider": "~deepseek"
  },
  "~deepseek/deepseek-v4-flash-latest": {
