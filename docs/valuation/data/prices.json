@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-17T18:57:17Z",
+ "updated": "2026-12-17T22:44:39Z",
  "quotes": {
   "AAPL": {
-   "price": 328.93,
+   "price": 328.73,
    "prev_close": 327.1588,
    "currency": "USD",
    "high_52w": 358.54,
@@ -12,11 +12,11 @@
    "high_3m_date": "2026-11-13",
    "low_3m": 323.2,
    "low_3m_date": "2026-12-16",
-   "time": "2026-12-17T18:57:10Z",
-   "change_pct": 0.00541
+   "time": "2026-12-17T22:44:33Z",
+   "change_pct": 0.0048
   },
   "AMD": {
-   "price": 500.72,
+   "price": 507.18,
    "prev_close": 458.99,
    "currency": "USD",
    "high_52w": 649.42,
@@ -26,11 +26,11 @@
    "high_3m_date": "2026-10-06",
    "low_3m": 370.4,
    "low_3m_date": "2026-11-25",
-   "time": "2026-12-17T18:57:12Z",
-   "change_pct": 0.09092
+   "time": "2026-12-17T22:44:35Z",
+   "change_pct": 0.10499
   },
   "AMZN": {
-   "price": 259.13,
+   "price": 259.43,
    "prev_close": 250.6249,
    "currency": "USD",
    "high_52w": 284.02,
@@ -40,25 +40,25 @@
    "high_3m_date": "2026-11-09",
    "low_3m": 229.36,
    "low_3m_date": "2026-10-30",
-   "time": "2026-12-17T18:57:12Z",
-   "change_pct": 0.03394
+   "time": "2026-12-17T22:44:35Z",
+   "change_pct": 0.03513
   },
   "AVGO": {
-   "price": 384.96,
+   "price": 389.05,
    "prev_close": 365.62,
    "currency": "USD",
    "high_52w": 481.57,
    "low_52w": 291.53,
    "source": "yfinance",
-   "high_3m": 385.78,
+   "high_3m": 389.64,
    "high_3m_date": "2026-12-17",
    "low_3m": 278.0,
    "low_3m_date": "2026-11-25",
-   "time": "2026-12-17T18:57:13Z",
-   "change_pct": 0.0529
+   "time": "2026-12-17T22:44:35Z",
+   "change_pct": 0.06408
   },
   "COST": {
-   "price": 1016.89,
+   "price": 1019.7,
    "prev_close": 1010.2093,
    "currency": "USD",
    "high_52w": 1113.74,
@@ -68,11 +68,11 @@
    "high_3m_date": "2026-11-17",
    "low_3m": 883.1,
    "low_3m_date": "2026-09-25",
-   "time": "2026-12-17T18:57:13Z",
-   "change_pct": 0.00661
+   "time": "2026-12-17T22:44:35Z",
+   "change_pct": 0.00939
   },
   "GOOGL": {
-   "price": 279.645,
+   "price": 279.92,
    "prev_close": 267.05,
    "currency": "USD",
    "high_52w": 402.62,
@@ -82,25 +82,25 @@
    "high_3m_date": "2026-09-22",
    "low_3m": 259.0,
    "low_3m_date": "2026-12-16",
-   "time": "2026-12-17T18:57:13Z",
-   "change_pct": 0.04716
+   "time": "2026-12-17T22:44:36Z",
+   "change_pct": 0.04819
   },
   "INTC": {
-   "price": 58.185,
+   "price": 58.59,
    "prev_close": 54.0368,
    "currency": "USD",
    "high_52w": 140.94,
-   "low_52w": 36.05,
+   "low_52w": 36.16,
    "source": "yfinance",
    "high_3m": 127.44,
    "high_3m_date": "2026-09-24",
    "low_3m": 49.16,
    "low_3m_date": "2026-11-25",
-   "time": "2026-12-17T18:57:14Z",
-   "change_pct": 0.07677
+   "time": "2026-12-17T22:44:36Z",
+   "change_pct": 0.08426
   },
   "META": {
-   "price": 708.27,
+   "price": 703.8,
    "prev_close": 679.6677,
    "currency": "USD",
    "high_52w": 777.59,
@@ -110,11 +110,11 @@
    "high_3m_date": "2026-09-24",
    "low_3m": 558.68,
    "low_3m_date": "2026-11-20",
-   "time": "2026-12-17T18:57:14Z",
-   "change_pct": 0.04208
+   "time": "2026-12-17T22:44:36Z",
+   "change_pct": 0.03551
   },
   "MRVL": {
-   "price": 174.115,
+   "price": 176.685,
    "prev_close": 160.28,
    "currency": "USD",
    "high_52w": 316.43,
@@ -124,11 +124,11 @@
    "high_3m_date": "2026-10-06",
    "low_3m": 117.8,
    "low_3m_date": "2026-11-25",
-   "time": "2026-12-17T18:57:14Z",
-   "change_pct": 0.08632
+   "time": "2026-12-17T22:44:37Z",
+   "change_pct": 0.10235
   },
   "MSFT": {
-   "price": 440.35,
+   "price": 439.2,
    "prev_close": 424.02,
    "currency": "USD",
    "high_52w": 555.8,
@@ -138,11 +138,11 @@
    "high_3m_date": "2026-11-04",
    "low_3m": 418.67,
    "low_3m_date": "2026-12-16",
-   "time": "2026-12-17T18:57:15Z",
-   "change_pct": 0.03851
+   "time": "2026-12-17T22:44:37Z",
+   "change_pct": 0.0358
   },
   "NFLX": {
-   "price": 60.3301,
+   "price": 60.48,
    "prev_close": 59.54,
    "currency": "USD",
    "high_52w": 107.79,
@@ -152,11 +152,11 @@
    "high_3m_date": "2026-09-17",
    "low_3m": 56.56,
    "low_3m_date": "2026-11-20",
-   "time": "2026-12-17T18:57:15Z",
-   "change_pct": 0.01327
+   "time": "2026-12-17T22:44:37Z",
+   "change_pct": 0.01579
   },
   "NVDA": {
-   "price": 137.44,
+   "price": 137.77,
    "prev_close": 124.8995,
    "currency": "USD",
    "high_52w": 239.24,
@@ -166,11 +166,11 @@
    "high_3m_date": "2026-10-06",
    "low_3m": 118.25,
    "low_3m_date": "2026-12-16",
-   "time": "2026-12-17T18:57:15Z",
-   "change_pct": 0.1004
+   "time": "2026-12-17T22:44:38Z",
+   "change_pct": 0.10305
   },
   "QCOM": {
-   "price": 166.38,
+   "price": 168.01,
    "prev_close": 157.8,
    "currency": "USD",
    "high_52w": 251.02,
@@ -180,39 +180,39 @@
    "high_3m_date": "2026-09-25",
    "low_3m": 145.82,
    "low_3m_date": "2026-12-15",
-   "time": "2026-12-17T18:57:16Z",
-   "change_pct": 0.05437
+   "time": "2026-12-17T22:44:38Z",
+   "change_pct": 0.0647
   },
   "SNDK": {
-   "price": 97.32,
-   "prev_close": 93.1346,
+   "price": 96.55,
+   "prev_close": 93.136,
    "currency": "USD",
    "high_52w": 291.875,
-   "low_52w": 25.8538,
+   "low_52w": 27.4325,
    "source": "yfinance",
    "high_3m": 238.685,
    "high_3m_date": "2026-09-22",
    "low_3m": 67.02,
    "low_3m_date": "2026-11-25",
-   "time": "2026-12-17T18:57:16Z",
-   "change_pct": 0.04494
+   "time": "2026-12-17T22:44:38Z",
+   "change_pct": 0.03666
   },
   "TSM": {
-   "price": 355.1499,
+   "price": 357.07,
    "prev_close": 336.35,
    "currency": "USD",
    "high_52w": 485.8,
-   "low_52w": 276.96,
+   "low_52w": 284.68,
    "source": "yfinance",
    "high_3m": 487.47,
    "high_3m_date": "2026-10-05",
    "low_3m": 317.3,
    "low_3m_date": "2026-12-15",
-   "time": "2026-12-17T18:57:16Z",
-   "change_pct": 0.05589
+   "time": "2026-12-17T22:44:39Z",
+   "change_pct": 0.0616
   },
   "WMT": {
-   "price": 119.3764,
+   "price": 120.12,
    "prev_close": 119.3,
    "currency": "USD",
    "high_52w": 134.2,
@@ -222,8 +222,8 @@
    "high_3m_date": "2026-11-25",
    "low_3m": 103.39,
    "low_3m_date": "2026-10-05",
-   "time": "2026-12-17T18:57:17Z",
-   "change_pct": 0.00064
+   "time": "2026-12-17T22:44:39Z",
+   "change_pct": 0.00687
   }
  }
 }
