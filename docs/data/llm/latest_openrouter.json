@@ -44,15 +44,15 @@
  "amazon/ergo-1.0": {
   "context": 1048576,
   "created": "2026-12-01",
-  "input": 1.0,
-  "output": 3.0,
+  "input": 0.78,
+  "output": 2.34,
   "provider": "amazon"
  },
  "amazon/ergo-1.0:tee": {
   "context": 1048576,
   "created": "2026-12-01",
-  "input": 0.6375,
-  "output": 1.9875,
+  "input": 0.85,
+  "output": 2.65,
   "provider": "amazon"
  },
  "amazon/nova-2-lite-v1": {
@@ -408,8 +408,8 @@
  "deepseek/deepseek-chat": {
   "context": 163840,
   "created": "2024-12-26",
-  "input": 0.2574,
-  "output": 1.0287,
+  "input": 0.32,
+  "output": 0.89,
   "provider": "deepseek"
  },
  "deepseek/deepseek-chat-v3-0324": {
@@ -443,8 +443,8 @@
  "deepseek/deepseek-v3.2": {
   "context": 163840,
   "created": "2025-12-01",
-  "input": 0.28,
-  "output": 0.42,
+  "input": 0.26,
+  "output": 0.38,
   "provider": "deepseek"
  },
  "deepseek/deepseek-v3.2-exp": {
@@ -506,8 +506,8 @@
  "deepseek/deepseek-v4.1-flash-1017": {
   "context": 1048576,
   "created": "2026-10-17",
-  "input": 0.045,
-  "output": 0.25,
+  "input": 0.1,
+  "output": 0.4,
   "provider": "deepseek"
  },
  "deepseek/deepseek-v4.1-flash-1017:batch": {
@@ -536,6 +536,13 @@
   "created": "2026-12-14",
   "input": 0.05,
   "output": 0.15,
+  "provider": "deepseek"
+ },
+ "deepseek/deepseek-v4.1-flash-1214:tee": {
+  "context": 1048576,
+  "created": "2026-12-14",
+  "input": 0.6,
+  "output": 1.45,
   "provider": "deepseek"
  },
  "deepseek/deepseek-v4.1-flash:batch": {
@@ -870,8 +877,8 @@
  "google/gemma-4-26b-a4b-it": {
   "context": 262144,
   "created": "2026-04-03",
-  "input": 0.09,
-  "output": 0.27,
+  "input": 0.0329,
+  "output": 0.1206,
   "provider": "google"
  },
  "google/gemma-4-26b-a4b-it:free": {
@@ -884,8 +891,8 @@
  "google/gemma-4-26b-a4b-it:tee": {
   "context": 262144,
   "created": "2026-04-03",
-  "input": 0.032,
-  "output": 0.117,
+  "input": 0.04,
+  "output": 0.146,
   "provider": "google"
  },
  "google/gemma-4-31b-it": {
@@ -905,8 +912,8 @@
  "google/gemma-4-31b-it:tee": {
   "context": 131072,
   "created": "2026-04-02",
-  "input": 0.096,
-  "output": 0.296,
+  "input": 0.12,
+  "output": 0.37,
   "provider": "google"
  },
  "google/lyria-3-clip-preview": {
@@ -1119,25 +1126,11 @@
   "output": 4.25,
   "provider": "meta"
  },
- "meta/muse-spark-1.2-contributor": {
-  "context": 1048576,
-  "created": "2026-08-21",
-  "input": 0.1,
-  "output": 0.2,
-  "provider": "meta"
- },
  "meta/muse-spark-1.3": {
   "context": 1048576,
   "created": "2026-09-02",
   "input": 1.25,
   "output": 4.25,
-  "provider": "meta"
- },
- "meta/muse-spark-1.3-contributor": {
-  "context": 1048576,
-  "created": "2026-09-02",
-  "input": 0.1,
-  "output": 0.2,
   "provider": "meta"
  },
  "meta/muse-spark-open": {
@@ -1197,7 +1190,7 @@
   "provider": "minimax"
  },
  "minimax/minimax-m4": {
-  "context": 1000000,
+  "context": 1048576,
   "created": "2026-12-03",
   "input": 0.8,
   "output": 3.1,
@@ -1243,6 +1236,20 @@
   "created": "2025-12-02",
   "input": 0.075,
   "output": 0.075,
+  "provider": "mistralai"
+ },
+ "mistralai/mistral-5-flash": {
+  "context": 1048576,
+  "created": "2026-12-17",
+  "input": 0.084,
+  "output": 0.24,
+  "provider": "mistralai"
+ },
+ "mistralai/mistral-5-nano": {
+  "context": 1048576,
+  "created": "2026-12-17",
+  "input": 0.042,
+  "output": 0.12,
   "provider": "mistralai"
  },
  "mistralai/mistral-large-2512": {
@@ -1367,7 +1374,7 @@
  "moonshotai/kimi-k3.1-pro": {
   "context": 1048576,
   "created": "2026-10-23",
-  "input": 0.21,
+  "input": 0.207,
   "output": 8.1,
   "provider": "moonshotai"
  },
@@ -1390,13 +1397,6 @@
   "created": "2025-07-07",
   "input": 0.8,
   "output": 1.2,
-  "provider": "morph"
- },
- "morph/morph-v3-fast:batch": {
-  "context": 81920,
-  "created": "2025-07-07",
-  "input": 0.4,
-  "output": 0.6,
   "provider": "morph"
  },
  "morph/morph-v3-large": {
@@ -2347,8 +2347,8 @@
  "qwen/qwen3.5-27b:tee": {
   "context": 262144,
   "created": "2026-02-25",
-  "input": 0.18,
-  "output": 1.5,
+  "input": 0.225,
+  "output": 1.88,
   "provider": "qwen"
  },
  "qwen/qwen3.5-35b-a3b": {
@@ -2403,8 +2403,8 @@
  "qwen/qwen3.6-27b:tee": {
   "context": 262144,
   "created": "2026-04-27",
-  "input": 0.249,
-  "output": 2.43,
+  "input": 0.31,
+  "output": 3.04,
   "provider": "qwen"
  },
  "qwen/qwen3.6-35b-a3b": {
@@ -2466,8 +2466,8 @@
  "qwen/qwen3.8-27b": {
   "context": 1024000,
   "created": "2026-08-14",
-  "input": 0.035,
-  "output": 1.5,
+  "input": 0.04,
+  "output": 1.35,
   "provider": "qwen"
  },
  "qwen/qwen3.8-27b:batch": {
@@ -2480,8 +2480,8 @@
  "qwen/qwen3.8-27b:tee": {
   "context": 262144,
   "created": "2026-08-14",
-  "input": 0.06,
-  "output": 1.25,
+  "input": 0.075,
+  "output": 1.56,
   "provider": "qwen"
  },
  "qwen/qwen3.8-flash": {
@@ -2522,15 +2522,15 @@
  "qwen/qwen4-35b-a3b": {
   "context": 1048576,
   "created": "2026-12-04",
-  "input": 0.02,
-  "output": 0.15,
+  "input": 0.06,
+  "output": 0.36,
   "provider": "qwen"
  },
  "qwen/qwen4-35b-a3b:tee": {
   "context": 1048576,
   "created": "2026-12-04",
-  "input": 0.029,
-  "output": 0.175,
+  "input": 0.036,
+  "output": 0.22,
   "provider": "qwen"
  },
  "qwen/qwen4-max": {
@@ -2543,8 +2543,8 @@
  "radixark/daisyrose-27b": {
   "context": 262144,
   "created": "2026-11-21",
-  "input": 0.15,
-  "output": 1.875,
+  "input": 0.2,
+  "output": 2.5,
   "provider": "radixark"
  },
  "recursive/flint-v1.1:free": {
@@ -2557,8 +2557,8 @@
  "reflection/beam-1.0-501b-a23b": {
   "context": 1048576,
   "created": "2026-10-16",
-  "input": 0.26,
-  "output": 1.0,
+  "input": 0.125,
+  "output": 0.4,
   "provider": "reflection"
  },
  "rekaai/reka-edge": {
@@ -2739,15 +2739,15 @@
  "thinkingmachines/inkling-2-mini": {
   "context": 1048576,
   "created": "2026-11-21",
-  "input": 0.075,
-  "output": 0.3,
+  "input": 0.0248,
+  "output": 0.099,
   "provider": "thinkingmachines"
  },
  "thinkingmachines/inkling-2-mini:tee": {
   "context": 262144,
   "created": "2026-11-21",
-  "input": 0.0241,
-  "output": 0.0965,
+  "input": 0.06,
+  "output": 0.24,
   "provider": "thinkingmachines"
  },
  "thinkingmachines/inkling-2-small": {
@@ -2935,8 +2935,8 @@
  "z-ai/glm-4.7": {
   "context": 202752,
   "created": "2025-12-22",
-  "input": 0.4,
-  "output": 1.75,
+  "input": 0.6,
+  "output": 2.2,
   "provider": "z-ai"
  },
  "z-ai/glm-4.7-flash": {
@@ -3096,8 +3096,8 @@
  "~deepseek/deepseek-flash-latest:tee": {
   "context": 1048576,
   "created": "2026-09-14",
-  "input": 0.3,
-  "output": 1.2,
+  "input": 0.6,
+  "output": 1.45,
   "provider": "~deepseek"
  },
  "~deepseek/deepseek-pro-latest": {
@@ -3159,7 +3159,7 @@
  "~moonshotai/kimi-pro-latest": {
   "context": 1048576,
   "created": "2026-11-30",
-  "input": 0.21,
+  "input": 0.207,
   "output": 8.1,
   "provider": "~moonshotai"
  },

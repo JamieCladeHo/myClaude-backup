@@ -1661,6 +1661,30 @@
   "output": 0.15,
   "provider": "mistral"
  },
+ "mistral/mistral-5-0-flash": {
+  "context": 1048576,
+  "input": 0.21,
+  "output": 0.6,
+  "provider": "mistral"
+ },
+ "mistral/mistral-5-0-nano": {
+  "context": 1048576,
+  "input": 0.105,
+  "output": 0.3,
+  "provider": "mistral"
+ },
+ "mistral/mistral-5-flash": {
+  "context": 1048576,
+  "input": 0.21,
+  "output": 0.6,
+  "provider": "mistral"
+ },
+ "mistral/mistral-5-nano": {
+  "context": 1048576,
+  "input": 0.105,
+  "output": 0.3,
+  "provider": "mistral"
+ },
  "mistral/mistral-code-agent-latest": {
   "context": 256000,
   "input": 0.4,
