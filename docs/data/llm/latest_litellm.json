@@ -701,6 +701,12 @@
   "output": 20.0,
   "provider": "gemini"
  },
+ "gemini/gemini-4-helium-eap": {
+  "context": 1048576,
+  "input": 1.5,
+  "output": 7.5,
+  "provider": "gemini"
+ },
  "gemini/gemini-4-hydrogen": {
   "context": 1048576,
   "input": 1.5,
@@ -747,6 +753,12 @@
   "context": 8192,
   "input": 0.35,
   "output": 1.05,
+  "provider": "gemini"
+ },
+ "gemini/gemini-helium": {
+  "context": 1048576,
+  "input": 1.5,
+  "output": 7.5,
   "provider": "gemini"
  },
  "gemini/gemini-omni-1.1-flash": {

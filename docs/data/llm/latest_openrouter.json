@@ -48,6 +48,13 @@
   "output": 2.34,
   "provider": "amazon"
  },
+ "amazon/ergo-1.0:batch": {
+  "context": 1048576,
+  "created": "2026-12-01",
+  "input": 0.5,
+  "output": 1.5,
+  "provider": "amazon"
+ },
  "amazon/ergo-1.0:tee": {
   "context": 1048576,
   "created": "2026-12-01",
@@ -408,8 +415,8 @@
  "deepseek/deepseek-chat": {
   "context": 163840,
   "created": "2024-12-26",
-  "input": 0.32,
-  "output": 0.89,
+  "input": 0.2574,
+  "output": 1.0287,
   "provider": "deepseek"
  },
  "deepseek/deepseek-chat-v3-0324": {
@@ -485,15 +492,15 @@
  "deepseek/deepseek-v4-pro": {
   "context": 1048576,
   "created": "2026-04-24",
-  "input": 0.8882,
+  "input": 0.8812,
   "output": 1.5082,
   "provider": "deepseek"
  },
  "deepseek/deepseek-v4-pro-0813": {
   "context": 1048576,
   "created": "2026-08-12",
-  "input": 1.32,
-  "output": 3.96,
+  "input": 0.66,
+  "output": 1.98,
   "provider": "deepseek"
  },
  "deepseek/deepseek-v4.1-flash": {
@@ -528,21 +535,21 @@
   "context": 1048576,
   "created": "2026-12-14",
   "input": 0.034,
-  "output": 0.46,
+  "output": 0.75,
   "provider": "deepseek"
  },
  "deepseek/deepseek-v4.1-flash-1214:batch": {
   "context": 1048576,
   "created": "2026-12-14",
-  "input": 0.05,
-  "output": 0.15,
+  "input": 0.048,
+  "output": 0.19,
   "provider": "deepseek"
  },
  "deepseek/deepseek-v4.1-flash-1214:tee": {
   "context": 1048576,
   "created": "2026-12-14",
-  "input": 0.6,
-  "output": 1.45,
+  "input": 0.55,
+  "output": 1.4,
   "provider": "deepseek"
  },
  "deepseek/deepseek-v4.1-flash:batch": {
@@ -811,6 +818,20 @@
   "output": 7.5,
   "provider": "google"
  },
+ "google/gemini-helium": {
+  "context": 1048576,
+  "created": "2026-12-18",
+  "input": 1.5,
+  "output": 7.5,
+  "provider": "google"
+ },
+ "google/gemini-helium:batch": {
+  "context": 1048576,
+  "created": "2026-12-18",
+  "input": 0.75,
+  "output": 3.75,
+  "provider": "google"
+ },
  "google/gemini-nano-banana-2.1": {
   "context": 65536,
   "created": "2026-10-06",
@@ -877,8 +898,8 @@
  "google/gemma-4-26b-a4b-it": {
   "context": 262144,
   "created": "2026-04-03",
-  "input": 0.0329,
-  "output": 0.1206,
+  "input": 0.0562,
+  "output": 0.1688,
   "provider": "google"
  },
  "google/gemma-4-26b-a4b-it:free": {
@@ -891,8 +912,8 @@
  "google/gemma-4-26b-a4b-it:tee": {
   "context": 262144,
   "created": "2026-04-03",
-  "input": 0.04,
-  "output": 0.146,
+  "input": 0.032,
+  "output": 0.117,
   "provider": "google"
  },
  "google/gemma-4-31b-it": {
@@ -910,10 +931,10 @@
   "provider": "google"
  },
  "google/gemma-4-31b-it:tee": {
-  "context": 131072,
+  "context": 262144,
   "created": "2026-04-02",
-  "input": 0.12,
-  "output": 0.37,
+  "input": 0.096,
+  "output": 0.296,
   "provider": "google"
  },
  "google/lyria-3-clip-preview": {
@@ -1101,8 +1122,8 @@
  "meta/muse-glimmer-30b": {
   "context": 131072,
   "created": "2026-08-09",
-  "input": 0.13,
-  "output": 0.9,
+  "input": 0.3,
+  "output": 1.2,
   "provider": "meta"
  },
  "meta/muse-glimmer-30b:batch": {
@@ -1392,6 +1413,13 @@
   "output": 11.4,
   "provider": "moonshotai"
  },
+ "moonshotai/kimi-k3:tee": {
+  "context": 1048576,
+  "created": "2026-07-16",
+  "input": 1.85,
+  "output": 9.5,
+  "provider": "moonshotai"
+ },
  "morph/morph-v3-fast": {
   "context": 262144,
   "created": "2025-07-07",
@@ -1419,6 +1447,13 @@
   "input": 0.3,
   "output": 1.2,
   "provider": "motif-technologies"
+ },
+ "nex-agi/nex-ic": {
+  "context": 262144,
+  "created": "2026-12-17",
+  "input": 0.6,
+  "output": 2.4,
+  "provider": "nex-agi"
  },
  "nousresearch/hermes-4-405b": {
   "context": 131072,
@@ -1463,10 +1498,10 @@
   "provider": "nvidia"
  },
  "nvidia/nemotron-3.5-lightning": {
-  "context": 1048576,
+  "context": 262144,
   "created": "2026-08-11",
-  "input": 0.03,
-  "output": 0.15,
+  "input": 0.02,
+  "output": 0.096,
   "provider": "nvidia"
  },
  "nvidia/nemotron-3.5-lightning:free": {
@@ -2102,8 +2137,8 @@
  "openai/gpt-oss-120b": {
   "context": 131072,
   "created": "2025-08-05",
-  "input": 0.09,
-  "output": 0.36,
+  "input": 0.037,
+  "output": 0.17,
   "provider": "openai"
  },
  "openai/gpt-oss-120b:batch": {
@@ -2196,6 +2231,20 @@
   "input": 2.0,
   "output": 8.0,
   "provider": "perplexity"
+ },
+ "prime-intellect/intellect-4": {
+  "context": 1048576,
+  "created": "2026-12-19",
+  "input": 0.1,
+  "output": 0.4,
+  "provider": "prime-intellect"
+ },
+ "prime-intellect/intellect-4:free": {
+  "context": 1048576,
+  "created": "2026-12-19",
+  "input": 0.0,
+  "output": 0.0,
+  "provider": "prime-intellect"
  },
  "prism-ml/ternary-bonsai-2-27b": {
   "context": 262144,
@@ -2368,8 +2417,8 @@
  "qwen/qwen3.5-9b": {
   "context": 262144,
   "created": "2026-03-10",
-  "input": 0.085,
-  "output": 0.125,
+  "input": 0.066,
+  "output": 0.097,
   "provider": "qwen"
  },
  "qwen/qwen3.5-flash-02-23": {
@@ -2396,7 +2445,7 @@
  "qwen/qwen3.6-27b": {
   "context": 262144,
   "created": "2026-04-27",
-  "input": 0.32,
+  "input": 0.45,
   "output": 3.2,
   "provider": "qwen"
  },
@@ -2410,8 +2459,8 @@
  "qwen/qwen3.6-35b-a3b": {
   "context": 262144,
   "created": "2026-04-27",
-  "input": 0.12,
-  "output": 0.9,
+  "input": 0.117,
+  "output": 0.878,
   "provider": "qwen"
  },
  "qwen/qwen3.6-flash": {
@@ -2466,8 +2515,8 @@
  "qwen/qwen3.8-27b": {
   "context": 1024000,
   "created": "2026-08-14",
-  "input": 0.04,
-  "output": 1.35,
+  "input": 0.06,
+  "output": 1.96,
   "provider": "qwen"
  },
  "qwen/qwen3.8-27b:batch": {
@@ -2522,15 +2571,15 @@
  "qwen/qwen4-35b-a3b": {
   "context": 1048576,
   "created": "2026-12-04",
-  "input": 0.06,
-  "output": 0.36,
+  "input": 0.02,
+  "output": 0.15,
   "provider": "qwen"
  },
  "qwen/qwen4-35b-a3b:tee": {
   "context": 1048576,
   "created": "2026-12-04",
-  "input": 0.036,
-  "output": 0.22,
+  "input": 0.029,
+  "output": 0.175,
   "provider": "qwen"
  },
  "qwen/qwen4-max": {
@@ -2897,25 +2946,11 @@
   "output": 8.7,
   "provider": "xiaomi"
  },
- "z-ai/glm-4.5": {
-  "context": 131072,
-  "created": "2025-07-25",
-  "input": 0.6,
-  "output": 2.2,
-  "provider": "z-ai"
- },
  "z-ai/glm-4.5-air": {
   "context": 131072,
   "created": "2025-07-25",
   "input": 0.2,
   "output": 1.1,
-  "provider": "z-ai"
- },
- "z-ai/glm-4.5v": {
-  "context": 65536,
-  "created": "2025-08-11",
-  "input": 0.6,
-  "output": 1.8,
   "provider": "z-ai"
  },
  "z-ai/glm-4.6": {
@@ -2935,8 +2970,8 @@
  "z-ai/glm-4.7": {
   "context": 202752,
   "created": "2025-12-22",
-  "input": 0.6,
-  "output": 2.2,
+  "input": 0.4,
+  "output": 1.75,
   "provider": "z-ai"
  },
  "z-ai/glm-4.7-flash": {
@@ -2949,22 +2984,15 @@
  "z-ai/glm-5": {
   "context": 204800,
   "created": "2026-02-11",
-  "input": 1.0,
-  "output": 3.2,
-  "provider": "z-ai"
- },
- "z-ai/glm-5-turbo": {
-  "context": 202752,
-  "created": "2026-03-15",
-  "input": 1.2,
-  "output": 4.0,
+  "input": 0.6,
+  "output": 1.92,
   "provider": "z-ai"
  },
  "z-ai/glm-5.1": {
   "context": 204800,
   "created": "2026-04-07",
-  "input": 1.4,
-  "output": 4.4,
+  "input": 0.94,
+  "output": 2.95,
   "provider": "z-ai"
  },
  "z-ai/glm-5.1:tee": {
@@ -2991,8 +3019,8 @@
  "z-ai/glm-5.3-flash": {
   "context": 1048576,
   "created": "2026-08-26",
-  "input": 0.074,
-  "output": 0.24,
+  "input": 0.042,
+  "output": 0.184,
   "provider": "z-ai"
  },
  "z-ai/glm-5.3-flash:batch": {
@@ -3090,21 +3118,21 @@
   "context": 1048576,
   "created": "2026-09-14",
   "input": 0.034,
-  "output": 0.46,
+  "output": 0.75,
   "provider": "~deepseek"
  },
  "~deepseek/deepseek-flash-latest:tee": {
   "context": 1048576,
   "created": "2026-09-14",
-  "input": 0.6,
-  "output": 1.45,
+  "input": 0.55,
+  "output": 1.4,
   "provider": "~deepseek"
  },
  "~deepseek/deepseek-pro-latest": {
   "context": 1048576,
   "created": "2026-09-14",
-  "input": 1.32,
-  "output": 3.96,
+  "input": 0.66,
+  "output": 1.98,
   "provider": "~deepseek"
  },
  "~deepseek/deepseek-v4-flash-latest": {
@@ -3128,9 +3156,9 @@
   "output": 7.5,
   "provider": "~google"
  },
- "~google/gemini-hydrogen-latest": {
+ "~google/gemini-helium-latest": {
   "context": 1048576,
-  "created": "2026-11-30",
+  "created": "2026-12-18",
   "input": 1.5,
   "output": 7.5,
   "provider": "~google"
@@ -3154,6 +3182,13 @@
   "created": "2026-04-27",
   "input": 0.192,
   "output": 15.9,
+  "provider": "~moonshotai"
+ },
+ "~moonshotai/kimi-latest:tee": {
+  "context": 1048576,
+  "created": "2026-04-27",
+  "input": 1.85,
+  "output": 9.5,
   "provider": "~moonshotai"
  },
  "~moonshotai/kimi-pro-latest": {
@@ -3215,8 +3250,8 @@
  "~z-ai/glm-flash-latest": {
   "context": 1048576,
   "created": "2026-08-27",
-  "input": 0.074,
-  "output": 0.24,
+  "input": 0.042,
+  "output": 0.184,
   "provider": "~z-ai"
  },
  "~z-ai/glm-flash-latest:tee": {
