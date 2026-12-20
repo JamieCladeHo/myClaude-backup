@@ -2992,3 +2992,14 @@ date,source,model,provider,input_usd_per_mtok,output_usd_per_mtok,event
 2026-12-19,openrouter,z-ai/glm-4.5v,z-ai,,,removed
 2026-12-19,openrouter,z-ai/glm-5-turbo,z-ai,,,removed
 2026-12-19,openrouter,~google/gemini-hydrogen-latest,~google,,,removed
+2026-12-20,openrouter,meta/muse-glimmer-1.5,meta,0.3,1.2,new
+2026-12-20,openrouter,deepseek/deepseek-v4.1-flash-1214,deepseek,0.034,0.6,change
+2026-12-20,openrouter,deepseek/deepseek-v4.1-flash-1214:batch,deepseek,0.05,0.15,change
+2026-12-20,openrouter,qwen/qwen4-35b-a3b:batch,qwen,0.03,0.18,new
+2026-12-20,openrouter,deepseek/deepseek-v4.1-flash-1017,deepseek,0.098,0.294,change
+2026-12-20,openrouter,~deepseek/deepseek-flash-latest,~deepseek,0.034,0.6,change
+2026-12-20,openrouter,qwen/qwen3.6-35b-a3b,qwen,0.12,0.9,change
+2026-12-20,openrouter,qwen/qwen3.5-9b,qwen,0.085,0.125,change
+2026-12-20,openrouter,qwen/qwen3.5-35b-a3b,qwen,0.15,1.0,change
+2026-12-20,openrouter,moonshotai/kimi-k2.5,moonshotai,0.6,3.0,change
+2026-12-20,openrouter,google/gemma-3-27b-it,google,0.08,0.45,change
