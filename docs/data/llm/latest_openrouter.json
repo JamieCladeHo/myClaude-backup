@@ -51,8 +51,8 @@
  "amazon/ergo-1.0:batch": {
   "context": 1048576,
   "created": "2026-12-01",
-  "input": 0.5,
-  "output": 1.5,
+  "input": 0.4,
+  "output": 1.25,
   "provider": "amazon"
  },
  "amazon/ergo-1.0:tee": {
@@ -272,6 +272,13 @@
   "output": 10.0,
   "provider": "anthropic"
  },
+ "anthropic/claude-opus-5.6": {
+  "context": 1000000,
+  "created": "2026-12-21",
+  "input": 4.0,
+  "output": 20.0,
+  "provider": "anthropic"
+ },
  "anthropic/claude-opus-5:batch": {
   "context": 1000000,
   "created": "2026-07-24",
@@ -319,6 +326,13 @@
   "created": "2026-09-28",
   "input": 1.0,
   "output": 5.0,
+  "provider": "anthropic"
+ },
+ "anthropic/claude-sonnet-5.6": {
+  "context": 1000000,
+  "created": "2026-12-21",
+  "input": 2.0,
+  "output": 10.0,
   "provider": "anthropic"
  },
  "anthropic/claude-sonnet-5:batch": {
@@ -373,8 +387,8 @@
  "cognitivecomputations/dolphin-mistral-24b-venice-edition": {
   "context": 128000,
   "created": "2025-07-09",
-  "input": 0.2,
-  "output": 0.9,
+  "input": 0.1,
+  "output": 0.45,
   "provider": "cognitivecomputations"
  },
  "cohere/command-a": {
@@ -535,14 +549,14 @@
   "context": 1048576,
   "created": "2026-12-14",
   "input": 0.034,
-  "output": 0.6,
+  "output": 0.46,
   "provider": "deepseek"
  },
  "deepseek/deepseek-v4.1-flash-1214:batch": {
   "context": 1048576,
   "created": "2026-12-14",
   "input": 0.045,
-  "output": 0.191,
+  "output": 0.171,
   "provider": "deepseek"
  },
  "deepseek/deepseek-v4.1-flash-1214:tee": {
@@ -891,8 +905,8 @@
  "google/gemma-3-4b-it": {
   "context": 131072,
   "created": "2025-03-13",
-  "input": 0.05,
-  "output": 0.1,
+  "input": 0.04,
+  "output": 0.05,
   "provider": "google"
  },
  "google/gemma-4-26b-a4b-it": {
@@ -1402,8 +1416,8 @@
  "moonshotai/kimi-k3.1-pro": {
   "context": 1048576,
   "created": "2026-10-23",
-  "input": 0.207,
-  "output": 8.1,
+  "input": 0.2298,
+  "output": 8.991,
   "provider": "moonshotai"
  },
  "moonshotai/kimi-k3.1-pro:batch": {
@@ -1411,6 +1425,13 @@
   "created": "2026-10-23",
   "input": 0.372,
   "output": 5.583,
+  "provider": "moonshotai"
+ },
+ "moonshotai/kimi-k3.1-pro:tee": {
+  "context": 1048576,
+  "created": "2026-10-23",
+  "input": 4.0,
+  "output": 20.0,
   "provider": "moonshotai"
  },
  "moonshotai/kimi-k3:batch": {
@@ -2078,6 +2099,13 @@
   "output": 20.0,
   "provider": "openai"
  },
+ "openai/gpt-6.2-cyber": {
+  "context": 1050000,
+  "created": "2026-12-21",
+  "input": 40.0,
+  "output": 200.0,
+  "provider": "openai"
+ },
  "openai/gpt-6.2-sol": {
   "context": 1050000,
   "created": "2026-11-17",
@@ -2144,8 +2172,8 @@
  "openai/gpt-oss-120b": {
   "context": 131072,
   "created": "2025-08-05",
-  "input": 0.037,
-  "output": 0.17,
+  "input": 0.09,
+  "output": 0.36,
   "provider": "openai"
  },
  "openai/gpt-oss-120b:batch": {
@@ -2736,6 +2764,13 @@
   "output": 2.7,
   "provider": "stepfun"
  },
+ "subquadratic/subq-savant-1.5": {
+  "context": 4194304,
+  "created": "2026-12-21",
+  "input": 0.05,
+  "output": 0.25,
+  "provider": "subquadratic"
+ },
  "tencent/hy-mt2-1.8b": {
   "context": 8192,
   "created": "2026-08-20",
@@ -3033,15 +3068,15 @@
  "z-ai/glm-5.3": {
   "context": 1048576,
   "created": "2026-08-18",
-  "input": 0.0697,
-  "output": 1.4,
+  "input": 0.0774,
+  "output": 1.554,
   "provider": "z-ai"
  },
  "z-ai/glm-5.3-flash": {
   "context": 1048576,
   "created": "2026-08-26",
-  "input": 0.042,
-  "output": 0.184,
+  "input": 0.11,
+  "output": 0.6,
   "provider": "z-ai"
  },
  "z-ai/glm-5.3-flash:batch": {
@@ -3093,6 +3128,13 @@
   "output": 0.0,
   "provider": "z-ai"
  },
+ "z-ai/glm-5.3:tee": {
+  "context": 1048576,
+  "created": "2026-08-18",
+  "input": 1.8,
+  "output": 5.75,
+  "provider": "z-ai"
+ },
  "z-ai/glm-5.4": {
   "context": 1048576,
   "created": "2026-12-02",
@@ -3139,7 +3181,7 @@
   "context": 1048576,
   "created": "2026-09-14",
   "input": 0.034,
-  "output": 0.6,
+  "output": 0.46,
   "provider": "~deepseek"
  },
  "~deepseek/deepseek-flash-latest:tee": {
@@ -3215,8 +3257,15 @@
  "~moonshotai/kimi-pro-latest": {
   "context": 1048576,
   "created": "2026-11-30",
-  "input": 0.207,
-  "output": 8.1,
+  "input": 0.2298,
+  "output": 8.991,
+  "provider": "~moonshotai"
+ },
+ "~moonshotai/kimi-pro-latest:tee": {
+  "context": 1048576,
+  "created": "2026-11-30",
+  "input": 4.0,
+  "output": 20.0,
   "provider": "~moonshotai"
  },
  "~openai/gpt-astra-latest": {
@@ -3271,8 +3320,8 @@
  "~z-ai/glm-flash-latest": {
   "context": 1048576,
   "created": "2026-08-27",
-  "input": 0.042,
-  "output": 0.184,
+  "input": 0.11,
+  "output": 0.6,
   "provider": "~z-ai"
  },
  "~z-ai/glm-flash-latest:tee": {
@@ -3294,6 +3343,13 @@
   "created": "2026-08-19",
   "input": 0.0,
   "output": 0.0,
+  "provider": "~z-ai"
+ },
+ "~z-ai/glm-latest:tee": {
+  "context": 1048576,
+  "created": "2026-08-19",
+  "input": 1.8,
+  "output": 5.75,
   "provider": "~z-ai"
  }
 }
