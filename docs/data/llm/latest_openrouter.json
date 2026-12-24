@@ -51,8 +51,8 @@
  "amazon/ergo-1.0:batch": {
   "context": 1048576,
   "created": "2026-12-01",
-  "input": 0.448,
-  "output": 1.357,
+  "input": 0.5,
+  "output": 1.33,
   "provider": "amazon"
  },
  "amazon/ergo-1.0:tee": {
@@ -520,8 +520,8 @@
  "deepseek/deepseek-v4-pro": {
   "context": 1048576,
   "created": "2026-04-24",
-  "input": 0.8882,
-  "output": 1.5082,
+  "input": 0.89,
+  "output": 1.5016,
   "provider": "deepseek"
  },
  "deepseek/deepseek-v4-pro-0813": {
@@ -555,29 +555,29 @@
  "deepseek/deepseek-v4.1-flash-1017:tee": {
   "context": 1048576,
   "created": "2026-10-17",
-  "input": 0.3,
-  "output": 1.2,
+  "input": 0.21,
+  "output": 1.1,
   "provider": "deepseek"
  },
  "deepseek/deepseek-v4.1-flash-1214": {
   "context": 1048576,
   "created": "2026-12-14",
-  "input": 0.019,
-  "output": 0.13,
+  "input": 0.02,
+  "output": 0.1,
   "provider": "deepseek"
  },
  "deepseek/deepseek-v4.1-flash-1214:batch": {
   "context": 1048576,
   "created": "2026-12-14",
-  "input": 0.033,
-  "output": 0.127,
+  "input": 0.035,
+  "output": 0.133,
   "provider": "deepseek"
  },
  "deepseek/deepseek-v4.1-flash-1214:tee": {
   "context": 1048576,
   "created": "2026-12-14",
-  "input": 0.55,
-  "output": 1.4,
+  "input": 0.21,
+  "output": 1.1,
   "provider": "deepseek"
  },
  "deepseek/deepseek-v4.1-flash:batch": {
@@ -926,8 +926,8 @@
  "google/gemma-3-4b-it": {
   "context": 131072,
   "created": "2025-03-13",
-  "input": 0.04,
-  "output": 0.05,
+  "input": 0.05,
+  "output": 0.1,
   "provider": "google"
  },
  "google/gemma-4-26b-a4b-it": {
@@ -1052,8 +1052,8 @@
  "juice/juice-1": {
   "context": 32000,
   "created": "2026-12-15",
-  "input": 3.2,
-  "output": 17.6,
+  "input": 4.0,
+  "output": 22.0,
   "provider": "juice"
  },
  "kt/midm-k-3.0-pro": {
@@ -1430,8 +1430,8 @@
  "moonshotai/kimi-k3.1-pro": {
   "context": 1048576,
   "created": "2026-10-23",
-  "input": 1.41,
-  "output": 7.087,
+  "input": 0.3,
+  "output": 8.0,
   "provider": "moonshotai"
  },
  "moonshotai/kimi-k3.1-pro:batch": {
@@ -2445,7 +2445,7 @@
  "qwen/qwen3.5-35b-a3b": {
   "context": 262144,
   "created": "2026-02-25",
-  "input": 0.15,
+  "input": 0.14,
   "output": 1.0,
   "provider": "qwen"
  },
@@ -2743,6 +2743,13 @@
   "output": 0.0,
   "provider": "scaledown"
  },
+ "scaledown/toolcall-fast": {
+  "context": 100000,
+  "created": "2026-12-15",
+  "input": 0.04,
+  "output": 0.0,
+  "provider": "scaledown"
+ },
  "scaledown/toolcall:free": {
   "context": 1000000,
   "created": "2026-12-01",
@@ -2802,8 +2809,15 @@
  "tencent/hy4-flash": {
   "context": 1048576,
   "created": "2026-11-16",
-  "input": 0.07,
-  "output": 0.281,
+  "input": 0.035,
+  "output": 0.1405,
+  "provider": "tencent"
+ },
+ "tencent/hy4.1-flash": {
+  "context": 1048576,
+  "created": "2026-12-24",
+  "input": 0.035,
+  "output": 0.1405,
   "provider": "tencent"
  },
  "thedrummer/cydonia-24b-v4.1": {
@@ -2837,8 +2851,8 @@
  "thinkingmachines/inkling-2-mini": {
   "context": 1048576,
   "created": "2026-11-21",
-  "input": 0.06,
-  "output": 0.24,
+  "input": 0.0248,
+  "output": 0.099,
   "provider": "thinkingmachines"
  },
  "thinkingmachines/inkling-2-mini:tee": {
@@ -3180,15 +3194,15 @@
  "~deepseek/deepseek-flash-latest": {
   "context": 1048576,
   "created": "2026-09-14",
-  "input": 0.019,
-  "output": 0.13,
+  "input": 0.02,
+  "output": 0.1,
   "provider": "~deepseek"
  },
  "~deepseek/deepseek-flash-latest:tee": {
   "context": 1048576,
   "created": "2026-09-14",
-  "input": 0.55,
-  "output": 1.4,
+  "input": 0.21,
+  "output": 1.1,
   "provider": "~deepseek"
  },
  "~deepseek/deepseek-pro-latest": {
@@ -3257,8 +3271,8 @@
  "~moonshotai/kimi-pro-latest": {
   "context": 1048576,
   "created": "2026-11-30",
-  "input": 1.41,
-  "output": 7.087,
+  "input": 0.3,
+  "output": 8.0,
   "provider": "~moonshotai"
  },
  "~moonshotai/kimi-pro-latest:tee": {
