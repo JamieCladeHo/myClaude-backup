@@ -1560,13 +1560,13 @@
   "provider": "minimax"
  },
  "mistral/codestral-2508": {
-  "context": 128000,
+  "context": 256000,
   "input": 0.3,
   "output": 0.9,
   "provider": "mistral"
  },
  "mistral/codestral-latest": {
-  "context": 128000,
+  "context": 256000,
   "input": 0.3,
   "output": 0.9,
   "provider": "mistral"
@@ -1578,12 +1578,6 @@
   "provider": "mistral"
  },
  "mistral/deepseek-v4-1-flash-1017": {
-  "context": 1048576,
-  "input": 0.3,
-  "output": 1.2,
-  "provider": "mistral"
- },
- "mistral/deepseek-v4-1-flash-1214": {
   "context": 1048576,
   "input": 0.3,
   "output": 1.2,
@@ -1674,13 +1668,13 @@
   "provider": "mistral"
  },
  "mistral/ministral-3b-2512": {
-  "context": 262144,
+  "context": 131072,
   "input": 0.1,
   "output": 0.1,
   "provider": "mistral"
  },
  "mistral/ministral-3b-latest": {
-  "context": 262144,
+  "context": 131072,
   "input": 0.1,
   "output": 0.1,
   "provider": "mistral"
@@ -1728,13 +1722,13 @@
   "provider": "mistral"
  },
  "mistral/mistral-code-fim-latest": {
-  "context": 128000,
+  "context": 256000,
   "input": 0.3,
   "output": 0.9,
   "provider": "mistral"
  },
  "mistral/mistral-code-latest": {
-  "context": 128000,
+  "context": 256000,
   "input": 0.3,
   "output": 0.9,
   "provider": "mistral"

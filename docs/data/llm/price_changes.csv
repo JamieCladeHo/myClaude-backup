@@ -3081,3 +3081,13 @@ date,source,model,provider,input_usd_per_mtok,output_usd_per_mtok,event
 2026-12-24,openrouter,deepseek/deepseek-v4-pro,deepseek,0.89,1.5016,change
 2026-12-24,openrouter,qwen/qwen3.5-35b-a3b,qwen,0.14,1.0,change
 2026-12-24,openrouter,google/gemma-3-4b-it,google,0.05,0.1,change
+2026-12-25,litellm,mistral/deepseek-v4-1-flash-1214,mistral,,,removed
+2026-12-25,openrouter,deepseek/deepseek-v4.1-flash-1214:batch,deepseek,0.027,0.159,change
+2026-12-25,openrouter,amazon/ergo-1.0:batch,amazon,0.485,1.466,change
+2026-12-25,openrouter,z-ai/glm-5.3,z-ai,0.45,2.0,change
+2026-12-25,openrouter,moonshotai/kimi-k3:tee,moonshotai,2.3,12.0,change
+2026-12-25,openrouter,~moonshotai/kimi-latest:tee,~moonshotai,2.3,12.0,change
+2026-12-25,openrouter,deepseek/deepseek-v4-pro,deepseek,0.89,1.5069,change
+2026-12-25,openrouter,google/gemma-4-31b-it,google,0.069,0.115,change
+2026-12-25,openrouter,meta-llama/llama-3.1-8b-instruct,meta-llama,0.02,0.04,change
+2026-12-25,openrouter,thinkingmachines/inkling-small,thinkingmachines,,,removed

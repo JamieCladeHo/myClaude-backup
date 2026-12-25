@@ -51,8 +51,8 @@
  "amazon/ergo-1.0:batch": {
   "context": 1048576,
   "created": "2026-12-01",
-  "input": 0.5,
-  "output": 1.33,
+  "input": 0.485,
+  "output": 1.466,
   "provider": "amazon"
  },
  "amazon/ergo-1.0:tee": {
@@ -521,7 +521,7 @@
   "context": 1048576,
   "created": "2026-04-24",
   "input": 0.89,
-  "output": 1.5016,
+  "output": 1.5069,
   "provider": "deepseek"
  },
  "deepseek/deepseek-v4-pro-0813": {
@@ -569,8 +569,8 @@
  "deepseek/deepseek-v4.1-flash-1214:batch": {
   "context": 1048576,
   "created": "2026-12-14",
-  "input": 0.035,
-  "output": 0.133,
+  "input": 0.027,
+  "output": 0.159,
   "provider": "deepseek"
  },
  "deepseek/deepseek-v4.1-flash-1214:tee": {
@@ -954,8 +954,8 @@
  "google/gemma-4-31b-it": {
   "context": 262144,
   "created": "2026-04-02",
-  "input": 0.2,
-  "output": 0.4,
+  "input": 0.069,
+  "output": 0.115,
   "provider": "google"
  },
  "google/gemma-4-31b-it:free": {
@@ -1094,8 +1094,8 @@
  "meta-llama/llama-3.1-8b-instruct": {
   "context": 131072,
   "created": "2024-07-23",
-  "input": 0.05,
-  "output": 0.08,
+  "input": 0.02,
+  "output": 0.04,
   "provider": "meta-llama"
  },
  "meta-llama/llama-3.2-3b-instruct": {
@@ -1458,8 +1458,8 @@
  "moonshotai/kimi-k3:tee": {
   "context": 1048576,
   "created": "2026-07-16",
-  "input": 1.85,
-  "output": 9.5,
+  "input": 2.3,
+  "output": 12.0,
   "provider": "moonshotai"
  },
  "morph/morph-v3-fast": {
@@ -2876,13 +2876,6 @@
   "output": 1.0,
   "provider": "thinkingmachines"
  },
- "thinkingmachines/inkling-small": {
-  "context": 524288,
-  "created": "2026-07-30",
-  "input": 0.45,
-  "output": 1.2,
-  "provider": "thinkingmachines"
- },
  "thinkingmachines/inkling-small:batch": {
   "context": 524288,
   "created": "2026-07-30",
@@ -3082,8 +3075,8 @@
  "z-ai/glm-5.3": {
   "context": 1048576,
   "created": "2026-08-18",
-  "input": 0.0774,
-  "output": 1.554,
+  "input": 0.45,
+  "output": 2.0,
   "provider": "z-ai"
  },
  "z-ai/glm-5.3-flash": {
@@ -3264,8 +3257,8 @@
  "~moonshotai/kimi-latest:tee": {
   "context": 1048576,
   "created": "2026-04-27",
-  "input": 1.85,
-  "output": 9.5,
+  "input": 2.3,
+  "output": 12.0,
   "provider": "~moonshotai"
  },
  "~moonshotai/kimi-pro-latest": {
