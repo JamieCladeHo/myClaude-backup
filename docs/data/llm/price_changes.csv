@@ -3123,3 +3123,17 @@ date,source,model,provider,input_usd_per_mtok,output_usd_per_mtok,event
 2026-12-27,openrouter,mistralai/mistral-nemo:tee,mistralai,0.03,0.03,new
 2026-12-27,openrouter,moonshotai/kimi-k3:tee,moonshotai,,,removed
 2026-12-27,openrouter,~moonshotai/kimi-latest:tee,~moonshotai,,,removed
+2026-12-28,litellm,perplexity/perplexity/hydra-1-flash,perplexity,0.15,0.5,new
+2026-12-28,litellm,perplexity/anthropic/claude-opus-5-6,perplexity,4.0,20.0,new
+2026-12-28,litellm,perplexity/openai/gpt-6.3-astra,perplexity,8.0,40.0,new
+2026-12-28,litellm,perplexity/google/gemini-helium,perplexity,1.5,7.5,new
+2026-12-28,openrouter,deepseek/deepseek-v4.1-flash-1214:batch,deepseek,0.023,0.135,change
+2026-12-28,openrouter,qwen/qwen4-35b-a3b,qwen,0.06,0.36,change
+2026-12-28,openrouter,amazon/ergo-1.0:batch,amazon,0.5,1.337,change
+2026-12-28,openrouter,deepseek/deepseek-v4.1-flash-1017,deepseek,0.098,0.294,change
+2026-12-28,openrouter,inclusionai/ling-3.1-flash,inclusionai,0.4,1.2,change
+2026-12-28,openrouter,qwen/qwen3.8-27b,qwen,0.06,1.96,change
+2026-12-28,openrouter,nvidia/nemotron-3.5-lightning,nvidia,0.05,0.16,change
+2026-12-28,openrouter,google/gemma-4-26b-a4b-it,google,0.075,0.225,change
+2026-12-28,openrouter,google/gemma-4-31b-it,google,0.089,0.149,change
+2026-12-28,openrouter,cognitivecomputations/dolphin-mistral-24b-venice-edition,cognitivecomputations,0.2,0.9,change
