@@ -1,38 +1,38 @@
 {
- "_updated": "2027-01-01T08:15:18+00:00",
+ "_updated": "2027-01-02T07:43:47+00:00",
  "azure": {
   "generations": 9,
   "gpu_types": 7,
-  "last_success": "2027-01-01",
+  "last_success": "2027-01-02",
   "ok": true
  },
  "litellm": {
-  "events": 1,
-  "last_success": "2027-01-01",
+  "events": 7,
+  "last_success": "2027-01-02",
   "models": 505,
   "ok": true
  },
  "openrouter": {
-  "events": 22,
-  "last_success": "2027-01-01",
-  "models": 480,
+  "events": 9,
+  "last_success": "2027-01-02",
+  "models": 482,
   "ok": true
  },
  "openrouter_usage": {
-  "last_success": "2027-01-01",
+  "last_success": "2027-01-02",
   "ok": true,
   "source": "archive (未设置 OPENROUTER_API_KEY)",
   "through": "2026-12-27"
  },
  "skypilot": {
   "dates": 1,
-  "last_success": "2027-01-01",
+  "last_success": "2027-01-02",
   "ok": true,
   "stale_skipped": 4
  },
  "vast": {
-  "gpu_types": 7,
-  "last_success": "2027-01-01",
+  "gpu_types": 8,
+  "last_success": "2027-01-02",
   "offers": 64,
   "ok": true
  }

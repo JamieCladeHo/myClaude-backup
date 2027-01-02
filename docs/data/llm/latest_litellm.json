@@ -577,8 +577,8 @@
  },
  "gemini-flash-latest": {
   "context": 1048576,
-  "input": 0.75,
-  "output": 3.75,
+  "input": 1.5,
+  "output": 7.5,
   "provider": "gemini"
  },
  "gemini-flash-lite-latest": {
@@ -685,20 +685,20 @@
  },
  "gemini/gemini-3.6-flash": {
   "context": 1048576,
-  "input": 0.75,
-  "output": 3.75,
+  "input": 1.5,
+  "output": 7.5,
   "provider": "gemini"
  },
  "gemini/gemini-3.7-flash": {
   "context": 1048576,
-  "input": 0.75,
-  "output": 3.75,
+  "input": 1.5,
+  "output": 7.5,
   "provider": "gemini"
  },
  "gemini/gemini-3.8-flash": {
   "context": 1048576,
-  "input": 0.75,
-  "output": 3.75,
+  "input": 1.5,
+  "output": 7.5,
   "provider": "gemini"
  },
  "gemini/gemini-4-argon": {
@@ -739,8 +739,8 @@
  },
  "gemini/gemini-flash-latest": {
   "context": 1048576,
-  "input": 0.75,
-  "output": 3.75,
+  "input": 1.5,
+  "output": 7.5,
   "provider": "gemini"
  },
  "gemini/gemini-flash-lite-latest": {
@@ -793,14 +793,14 @@
  },
  "gemini/gemini-robotics-er-2-preview": {
   "context": 131072,
-  "input": 1.0,
-  "output": 5.0,
+  "input": 2.0,
+  "output": 10.0,
   "provider": "gemini"
  },
  "gemini/gemini-robotics-er-2-streaming-preview": {
   "context": 131072,
-  "input": 1.0,
-  "output": 5.0,
+  "input": 2.0,
+  "output": 10.0,
   "provider": "gemini"
  },
  "gemini/gemma-3-27b-it": {
